@@ -1,0 +1,6495 @@
+{
+  "overall_score": 80.41457173799492,
+  "grade": "B",
+  "face_coverage_pct": 92.38754325259517,
+  "saliency_accuracy_pct": 70.58823529411765,
+  "centering_pct": 60.207612456747405,
+  "stability_score": 87.46583733861088,
+  "cut_coherence_score": 100,
+  "edge_violation_pct": 6.9421487603305785,
+  "watchability_score": 68.89900662251655,
+  "hold_quality": 100,
+  "transition_decisiveness": 96.8543046357616,
+  "motion_budget": 0,
+  "second_scores": [
+    {
+      "time_sec": 0,
+      "crop_x": 2625,
+      "n_faces": 0,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 1,
+      "crop_x": 2625,
+      "n_faces": 7,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 2,
+      "crop_x": 2625,
+      "n_faces": 7,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 3,
+      "crop_x": 2625,
+      "n_faces": 7,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 4,
+      "crop_x": 1722,
+      "n_faces": 6,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 5,
+      "crop_x": 2033,
+      "n_faces": 6,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 6,
+      "crop_x": 1250,
+      "n_faces": 7,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 7,
+      "crop_x": 1250,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 8,
+      "crop_x": 1623,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 9,
+      "crop_x": 1623,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 10,
+      "crop_x": 2618,
+      "n_faces": 1,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 11,
+      "crop_x": 1271,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 12,
+      "crop_x": 1406,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 13,
+      "crop_x": 1406,
+      "n_faces": 3,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 14,
+      "crop_x": 792,
+      "n_faces": 3,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 15,
+      "crop_x": 579,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 16,
+      "crop_x": 1006,
+      "n_faces": 0,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 17,
+      "crop_x": 1433,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 18,
+      "crop_x": 2417,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 19,
+      "crop_x": 2417,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 20,
+      "crop_x": 2417,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 21,
+      "crop_x": 2417,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 22,
+      "crop_x": 2417,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 23,
+      "crop_x": 2417,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 24,
+      "crop_x": 2417,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 25,
+      "crop_x": 1437,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 26,
+      "crop_x": 1437,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 27,
+      "crop_x": 1437,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 28,
+      "crop_x": 2450,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 29,
+      "crop_x": 1709,
+      "n_faces": 2,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 30,
+      "crop_x": 1221,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 31,
+      "crop_x": 2625,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 32,
+      "crop_x": 1442,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 33,
+      "crop_x": 1442,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 34,
+      "crop_x": 1442,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 35,
+      "crop_x": 1442,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 36,
+      "crop_x": 1442,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 37,
+      "crop_x": 1472,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 38,
+      "crop_x": 1472,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 39,
+      "crop_x": 1472,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 40,
+      "crop_x": 1472,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 41,
+      "crop_x": 1472,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 42,
+      "crop_x": 1472,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 43,
+      "crop_x": 1472,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 44,
+      "crop_x": 1472,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 45,
+      "crop_x": 1472,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 46,
+      "crop_x": 2625,
+      "n_faces": 1,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 47,
+      "crop_x": 1825,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 48,
+      "crop_x": 1825,
+      "n_faces": 2,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 49,
+      "crop_x": 1778,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 50,
+      "crop_x": 2445,
+      "n_faces": 3,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 51,
+      "crop_x": 2445,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 52,
+      "crop_x": 2445,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 53,
+      "crop_x": 2445,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 54,
+      "crop_x": 2445,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 55,
+      "crop_x": 2445,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 56,
+      "crop_x": 222,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 57,
+      "crop_x": 235,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 58,
+      "crop_x": 627,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 59,
+      "crop_x": 426,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 60,
+      "crop_x": 625,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 61,
+      "crop_x": 625,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 62,
+      "crop_x": 625,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 63,
+      "crop_x": 585,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 64,
+      "crop_x": 585,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 65,
+      "crop_x": 585,
+      "n_faces": 3,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 66,
+      "crop_x": 1028,
+      "n_faces": 0,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 67,
+      "crop_x": 1470,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 68,
+      "crop_x": 1470,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 69,
+      "crop_x": 1470,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 70,
+      "crop_x": 1470,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 71,
+      "crop_x": 1470,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 72,
+      "crop_x": 1470,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 73,
+      "crop_x": 1470,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 74,
+      "crop_x": 1470,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 75,
+      "crop_x": 1470,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 76,
+      "crop_x": 1470,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 77,
+      "crop_x": 1470,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 78,
+      "crop_x": 1470,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 79,
+      "crop_x": 1470,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 80,
+      "crop_x": 1470,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 81,
+      "crop_x": 1470,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 82,
+      "crop_x": 1470,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 83,
+      "crop_x": 1470,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 84,
+      "crop_x": 1470,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 85,
+      "crop_x": 1470,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 86,
+      "crop_x": 1470,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 87,
+      "crop_x": 1470,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 88,
+      "crop_x": 1470,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 89,
+      "crop_x": 1470,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 90,
+      "crop_x": 1470,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 91,
+      "crop_x": 1470,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 92,
+      "crop_x": 1470,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 93,
+      "crop_x": 1470,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 94,
+      "crop_x": 1470,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 95,
+      "crop_x": 1470,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 96,
+      "crop_x": 1470,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 97,
+      "crop_x": 1470,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 98,
+      "crop_x": 1470,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 99,
+      "crop_x": 1470,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 100,
+      "crop_x": 1470,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 101,
+      "crop_x": 2453,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 102,
+      "crop_x": 2453,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 103,
+      "crop_x": 2453,
+      "n_faces": 3,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 104,
+      "crop_x": 116,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 105,
+      "crop_x": 516,
+      "n_faces": 3,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 106,
+      "crop_x": 516,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 107,
+      "crop_x": 1002,
+      "n_faces": 0,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 108,
+      "crop_x": 1488,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 109,
+      "crop_x": 1488,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 110,
+      "crop_x": 1488,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 111,
+      "crop_x": 1488,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 112,
+      "crop_x": 1488,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 113,
+      "crop_x": 1488,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 114,
+      "crop_x": 1488,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 115,
+      "crop_x": 1488,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 116,
+      "crop_x": 1954,
+      "n_faces": 0,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 117,
+      "crop_x": 1490,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 118,
+      "crop_x": 1490,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 119,
+      "crop_x": 1490,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 120,
+      "crop_x": 1490,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 121,
+      "crop_x": 2432,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 122,
+      "crop_x": 1500,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 123,
+      "crop_x": 1500,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 124,
+      "crop_x": 1500,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 125,
+      "crop_x": 1500,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 126,
+      "crop_x": 1500,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 127,
+      "crop_x": 1500,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 128,
+      "crop_x": 1500,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 129,
+      "crop_x": 1500,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 130,
+      "crop_x": 1500,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 131,
+      "crop_x": 1500,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 132,
+      "crop_x": 1500,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 133,
+      "crop_x": 1500,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 134,
+      "crop_x": 1500,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 135,
+      "crop_x": 1500,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 136,
+      "crop_x": 1500,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 137,
+      "crop_x": 1500,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 138,
+      "crop_x": 1500,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 139,
+      "crop_x": 1500,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 140,
+      "crop_x": 1500,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 141,
+      "crop_x": 1500,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 142,
+      "crop_x": 1500,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 143,
+      "crop_x": 1500,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 144,
+      "crop_x": 1500,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 145,
+      "crop_x": 1500,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 146,
+      "crop_x": 1500,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 147,
+      "crop_x": 1500,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 148,
+      "crop_x": 1530,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 149,
+      "crop_x": 1530,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 150,
+      "crop_x": 1530,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 151,
+      "crop_x": 1530,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 152,
+      "crop_x": 1530,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 153,
+      "crop_x": 1530,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 154,
+      "crop_x": 1530,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 155,
+      "crop_x": 1530,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 156,
+      "crop_x": 1530,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 157,
+      "crop_x": 1530,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 158,
+      "crop_x": 1530,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 159,
+      "crop_x": 1134,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 160,
+      "crop_x": 1160,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 161,
+      "crop_x": 2625,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 162,
+      "crop_x": 1175,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 163,
+      "crop_x": 770,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 164,
+      "crop_x": 2490,
+      "n_faces": 3,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 165,
+      "crop_x": 2625,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 166,
+      "crop_x": 2625,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 167,
+      "crop_x": 1494,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 168,
+      "crop_x": 1494,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 169,
+      "crop_x": 1494,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 170,
+      "crop_x": 868,
+      "n_faces": 0,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 171,
+      "crop_x": 251,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 172,
+      "crop_x": 251,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 173,
+      "crop_x": 1348,
+      "n_faces": 2,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 174,
+      "crop_x": 2445,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 175,
+      "crop_x": 2445,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 176,
+      "crop_x": 2445,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 177,
+      "crop_x": 2022,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 178,
+      "crop_x": 1599,
+      "n_faces": 0,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 179,
+      "crop_x": 2072,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 180,
+      "crop_x": 2072,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 181,
+      "crop_x": 404,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 182,
+      "crop_x": 1553,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 183,
+      "crop_x": 1553,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 184,
+      "crop_x": 1553,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 185,
+      "crop_x": 1553,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 186,
+      "crop_x": 1553,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 187,
+      "crop_x": 1553,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 188,
+      "crop_x": 1553,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 189,
+      "crop_x": 1553,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 190,
+      "crop_x": 1553,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 191,
+      "crop_x": 1553,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 192,
+      "crop_x": 1553,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 193,
+      "crop_x": 1553,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 194,
+      "crop_x": 1553,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 195,
+      "crop_x": 1553,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 196,
+      "crop_x": 1553,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 197,
+      "crop_x": 1553,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 198,
+      "crop_x": 1553,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 199,
+      "crop_x": 1553,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 200,
+      "crop_x": 1553,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 201,
+      "crop_x": 1203,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 202,
+      "crop_x": 2003,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 203,
+      "crop_x": 164,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 204,
+      "crop_x": 964,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 205,
+      "crop_x": 964,
+      "n_faces": 1,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 206,
+      "crop_x": 964,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 207,
+      "crop_x": 964,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 208,
+      "crop_x": 964,
+      "n_faces": 1,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 209,
+      "crop_x": 964,
+      "n_faces": 1,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 210,
+      "crop_x": 1656,
+      "n_faces": 2,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 211,
+      "crop_x": 1316,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 212,
+      "crop_x": 1388,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 213,
+      "crop_x": 1388,
+      "n_faces": 2,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 214,
+      "crop_x": 182,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 215,
+      "crop_x": 252,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 216,
+      "crop_x": 394,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 217,
+      "crop_x": 1416,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 218,
+      "crop_x": 1416,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 219,
+      "crop_x": 628,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 220,
+      "crop_x": 1473,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 221,
+      "crop_x": 1473,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 222,
+      "crop_x": 2225,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 223,
+      "crop_x": 2225,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 224,
+      "crop_x": 2425,
+      "n_faces": 1,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 225,
+      "crop_x": 2225,
+      "n_faces": 1,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 226,
+      "crop_x": 2225,
+      "n_faces": 1,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 227,
+      "crop_x": 2225,
+      "n_faces": 1,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 228,
+      "crop_x": 2225,
+      "n_faces": 1,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 229,
+      "crop_x": 2225,
+      "n_faces": 1,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 230,
+      "crop_x": 2225,
+      "n_faces": 1,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 231,
+      "crop_x": 2625,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 232,
+      "crop_x": 2625,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 233,
+      "crop_x": 2402,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 234,
+      "crop_x": 2402,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 235,
+      "crop_x": 2402,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 236,
+      "crop_x": 1966,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 237,
+      "crop_x": 1530,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 238,
+      "crop_x": 2426,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 239,
+      "crop_x": 2426,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 240,
+      "crop_x": 2426,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 241,
+      "crop_x": 206,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 242,
+      "crop_x": 2206,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 243,
+      "crop_x": 1553,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 244,
+      "crop_x": 1553,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 245,
+      "crop_x": 1553,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 246,
+      "crop_x": 1553,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 247,
+      "crop_x": 1553,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 248,
+      "crop_x": 1470,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 249,
+      "crop_x": 1470,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 250,
+      "crop_x": 2625,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 251,
+      "crop_x": 2625,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 252,
+      "crop_x": 715,
+      "n_faces": 2,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 253,
+      "crop_x": 715,
+      "n_faces": 2,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 254,
+      "crop_x": 1670,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 255,
+      "crop_x": 2430,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 256,
+      "crop_x": 2426,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 257,
+      "crop_x": 2426,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 258,
+      "crop_x": 2417,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 259,
+      "crop_x": 2417,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 260,
+      "crop_x": 1647,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 261,
+      "crop_x": 1647,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 262,
+      "crop_x": 1647,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 263,
+      "crop_x": 2136,
+      "n_faces": 1,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 264,
+      "crop_x": 2625,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 265,
+      "crop_x": 2025,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 266,
+      "crop_x": 1431,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 267,
+      "crop_x": 2625,
+      "n_faces": 3,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 268,
+      "crop_x": 1473,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 269,
+      "crop_x": 1473,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 270,
+      "crop_x": 1473,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 271,
+      "crop_x": 1473,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 272,
+      "crop_x": 1473,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 273,
+      "crop_x": 2385,
+      "n_faces": 4,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 274,
+      "crop_x": 2393,
+      "n_faces": 3,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 275,
+      "crop_x": 1926,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 276,
+      "crop_x": 1460,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 277,
+      "crop_x": 1460,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 278,
+      "crop_x": 1460,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 279,
+      "crop_x": 1460,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 280,
+      "crop_x": 1460,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 281,
+      "crop_x": 2042,
+      "n_faces": 1,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 282,
+      "crop_x": 2625,
+      "n_faces": 3,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 283,
+      "crop_x": 2048,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 284,
+      "crop_x": 2625,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 285,
+      "crop_x": 2225,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 286,
+      "crop_x": 2406,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 287,
+      "crop_x": 1446,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 288,
+      "crop_x": 1446,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 289,
+      "crop_x": 1446,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 290,
+      "crop_x": 1446,
+      "n_faces": 3,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 291,
+      "crop_x": 1446,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 292,
+      "crop_x": 2036,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 293,
+      "crop_x": 2225,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 294,
+      "crop_x": 2625,
+      "n_faces": 1,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 295,
+      "crop_x": 1825,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 296,
+      "crop_x": 1458,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 297,
+      "crop_x": 2042,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 298,
+      "crop_x": 2625,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 299,
+      "crop_x": 1825,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 300,
+      "crop_x": 1825,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 301,
+      "crop_x": 2225,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 302,
+      "crop_x": 2225,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 303,
+      "crop_x": 1644,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 304,
+      "crop_x": 1644,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 305,
+      "crop_x": 1644,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 306,
+      "crop_x": 1644,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 307,
+      "crop_x": 2372,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 308,
+      "crop_x": 1544,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 309,
+      "crop_x": 1544,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 310,
+      "crop_x": 2369,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 311,
+      "crop_x": 2369,
+      "n_faces": 4,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 312,
+      "crop_x": 1369,
+      "n_faces": 2,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 313,
+      "crop_x": 1569,
+      "n_faces": 2,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 314,
+      "crop_x": 327,
+      "n_faces": 3,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 315,
+      "crop_x": 1927,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 316,
+      "crop_x": 327,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 317,
+      "crop_x": 324,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 318,
+      "crop_x": 1524,
+      "n_faces": 3,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 319,
+      "crop_x": 2625,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 320,
+      "crop_x": 2225,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 321,
+      "crop_x": 1442,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 322,
+      "crop_x": 1499,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 323,
+      "crop_x": 1499,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 324,
+      "crop_x": 1825,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 325,
+      "crop_x": 1825,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 326,
+      "crop_x": 1512,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 327,
+      "crop_x": 1512,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 328,
+      "crop_x": 1512,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 329,
+      "crop_x": 1512,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 330,
+      "crop_x": 1512,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 331,
+      "crop_x": 1784,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 332,
+      "crop_x": 1184,
+      "n_faces": 2,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 333,
+      "crop_x": 2378,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 334,
+      "crop_x": 1802,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 335,
+      "crop_x": 1802,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 336,
+      "crop_x": 1049,
+      "n_faces": 3,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 337,
+      "crop_x": 1449,
+      "n_faces": 2,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 338,
+      "crop_x": 662,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 339,
+      "crop_x": 0,
+      "n_faces": 5,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 340,
+      "crop_x": 0,
+      "n_faces": 5,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 341,
+      "crop_x": 0,
+      "n_faces": 6,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 342,
+      "crop_x": 0,
+      "n_faces": 6,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 343,
+      "crop_x": 0,
+      "n_faces": 7,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 344,
+      "crop_x": 1487,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 345,
+      "crop_x": 1487,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 346,
+      "crop_x": 2625,
+      "n_faces": 1,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 347,
+      "crop_x": 1825,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 348,
+      "crop_x": 2345,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 349,
+      "crop_x": 1494,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 350,
+      "crop_x": 1494,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 351,
+      "crop_x": 1494,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 352,
+      "crop_x": 1494,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 353,
+      "crop_x": 1494,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 354,
+      "crop_x": 1494,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 355,
+      "crop_x": 1494,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 356,
+      "crop_x": 1494,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 357,
+      "crop_x": 1494,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 358,
+      "crop_x": 1494,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 359,
+      "crop_x": 1494,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 360,
+      "crop_x": 1494,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 361,
+      "crop_x": 1494,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 362,
+      "crop_x": 1494,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 363,
+      "crop_x": 1990,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 364,
+      "crop_x": 1990,
+      "n_faces": 5,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 365,
+      "crop_x": 1990,
+      "n_faces": 6,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 366,
+      "crop_x": 2625,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 367,
+      "crop_x": 1346,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 368,
+      "crop_x": 2414,
+      "n_faces": 3,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 369,
+      "crop_x": 2414,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 370,
+      "crop_x": 1578,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 371,
+      "crop_x": 1578,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 372,
+      "crop_x": 1578,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 373,
+      "crop_x": 1578,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 374,
+      "crop_x": 1578,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 375,
+      "crop_x": 1578,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 376,
+      "crop_x": 1578,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 377,
+      "crop_x": 1578,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 378,
+      "crop_x": 1305,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 379,
+      "crop_x": 2370,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 380,
+      "crop_x": 1482,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 381,
+      "crop_x": 1482,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 382,
+      "crop_x": 1482,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 383,
+      "crop_x": 1170,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 384,
+      "crop_x": 1170,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 385,
+      "crop_x": 1121,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 386,
+      "crop_x": 1134,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 387,
+      "crop_x": 2625,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 388,
+      "crop_x": 1161,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 389,
+      "crop_x": 1170,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 390,
+      "crop_x": 390,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 391,
+      "crop_x": 1652,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 392,
+      "crop_x": 1454,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 393,
+      "crop_x": 1454,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 394,
+      "crop_x": 1454,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 395,
+      "crop_x": 1454,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 396,
+      "crop_x": 1454,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 397,
+      "crop_x": 1454,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 398,
+      "crop_x": 1454,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 399,
+      "crop_x": 1454,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 400,
+      "crop_x": 2625,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 401,
+      "crop_x": 1473,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 402,
+      "crop_x": 1473,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 403,
+      "crop_x": 1473,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 404,
+      "crop_x": 1425,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 405,
+      "crop_x": 1434,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 406,
+      "crop_x": 2625,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 407,
+      "crop_x": 1790,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 408,
+      "crop_x": 1190,
+      "n_faces": 3,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 409,
+      "crop_x": 2312,
+      "n_faces": 3,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 410,
+      "crop_x": 2306,
+      "n_faces": 3,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 411,
+      "crop_x": 2361,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 412,
+      "crop_x": 1724,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 413,
+      "crop_x": 1724,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 414,
+      "crop_x": 2412,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 415,
+      "crop_x": 1589,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 416,
+      "crop_x": 1984,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 417,
+      "crop_x": 1584,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 418,
+      "crop_x": 1584,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 419,
+      "crop_x": 284,
+      "n_faces": 6,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 420,
+      "crop_x": 284,
+      "n_faces": 6,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 421,
+      "crop_x": 284,
+      "n_faces": 5,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 422,
+      "crop_x": 284,
+      "n_faces": 7,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 423,
+      "crop_x": 284,
+      "n_faces": 6,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 424,
+      "crop_x": 1646,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 425,
+      "crop_x": 1991,
+      "n_faces": 2,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 426,
+      "crop_x": 2591,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 427,
+      "crop_x": 1331,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 428,
+      "crop_x": 1422,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 429,
+      "crop_x": 1478,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 430,
+      "crop_x": 1879,
+      "n_faces": 2,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 431,
+      "crop_x": 1731,
+      "n_faces": 3,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 432,
+      "crop_x": 2625,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 433,
+      "crop_x": 1491,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 434,
+      "crop_x": 1491,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 435,
+      "crop_x": 2418,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 436,
+      "crop_x": 1493,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 437,
+      "crop_x": 1493,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 438,
+      "crop_x": 1493,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 439,
+      "crop_x": 1493,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 440,
+      "crop_x": 1493,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 441,
+      "crop_x": 1493,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 442,
+      "crop_x": 1493,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 443,
+      "crop_x": 1493,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 444,
+      "crop_x": 1493,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 445,
+      "crop_x": 1493,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 446,
+      "crop_x": 1493,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 447,
+      "crop_x": 1493,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 448,
+      "crop_x": 1493,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 449,
+      "crop_x": 1493,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 450,
+      "crop_x": 1493,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 451,
+      "crop_x": 1936,
+      "n_faces": 0,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 452,
+      "crop_x": 2378,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 453,
+      "crop_x": 1455,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 454,
+      "crop_x": 1455,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 455,
+      "crop_x": 1455,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 456,
+      "crop_x": 1455,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 457,
+      "crop_x": 1455,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 458,
+      "crop_x": 2417,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 459,
+      "crop_x": 2417,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 460,
+      "crop_x": 1939,
+      "n_faces": 0,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 461,
+      "crop_x": 1461,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 462,
+      "crop_x": 309,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 463,
+      "crop_x": 1509,
+      "n_faces": 2,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 464,
+      "crop_x": 1475,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 465,
+      "crop_x": 1475,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 466,
+      "crop_x": 1475,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 467,
+      "crop_x": 1475,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 468,
+      "crop_x": 312,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 469,
+      "crop_x": 2402,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 470,
+      "crop_x": 2402,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 471,
+      "crop_x": 2402,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 472,
+      "crop_x": 1487,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 473,
+      "crop_x": 2408,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 474,
+      "crop_x": 2408,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 475,
+      "crop_x": 2408,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 476,
+      "crop_x": 2408,
+      "n_faces": 3,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 477,
+      "crop_x": 2408,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 478,
+      "crop_x": 1284,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 479,
+      "crop_x": 1954,
+      "n_faces": 1,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 480,
+      "crop_x": 707,
+      "n_faces": 7,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 481,
+      "crop_x": 707,
+      "n_faces": 7,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 482,
+      "crop_x": 1409,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 483,
+      "crop_x": 2625,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 484,
+      "crop_x": 2403,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 485,
+      "crop_x": 2403,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 486,
+      "crop_x": 2403,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 487,
+      "crop_x": 2403,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 488,
+      "crop_x": 2403,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 489,
+      "crop_x": 2403,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 490,
+      "crop_x": 1661,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 491,
+      "crop_x": 1661,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 492,
+      "crop_x": 1661,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 493,
+      "crop_x": 1394,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 494,
+      "crop_x": 2594,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 495,
+      "crop_x": 2625,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 496,
+      "crop_x": 1491,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 497,
+      "crop_x": 1491,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 498,
+      "crop_x": 2444,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 499,
+      "crop_x": 279,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 500,
+      "crop_x": 924,
+      "n_faces": 0,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 501,
+      "crop_x": 2008,
+      "n_faces": 0,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 502,
+      "crop_x": 2447,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 503,
+      "crop_x": 2422,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 504,
+      "crop_x": 1584,
+      "n_faces": 2,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 505,
+      "crop_x": 1657,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 506,
+      "crop_x": 257,
+      "n_faces": 6,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 507,
+      "crop_x": 257,
+      "n_faces": 6,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 508,
+      "crop_x": 1539,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 509,
+      "crop_x": 1539,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 510,
+      "crop_x": 0,
+      "n_faces": 6,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 511,
+      "crop_x": 1164,
+      "n_faces": 0,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 512,
+      "crop_x": 1728,
+      "n_faces": 2,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 513,
+      "crop_x": 1128,
+      "n_faces": 6,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 514,
+      "crop_x": 1128,
+      "n_faces": 6,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 515,
+      "crop_x": 1128,
+      "n_faces": 2,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 516,
+      "crop_x": 1704,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 517,
+      "crop_x": 249,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 518,
+      "crop_x": 1001,
+      "n_faces": 3,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 519,
+      "crop_x": 1001,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 520,
+      "crop_x": 2453,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 521,
+      "crop_x": 2453,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 522,
+      "crop_x": 1776,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 523,
+      "crop_x": 1454,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 524,
+      "crop_x": 311,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 525,
+      "crop_x": 259,
+      "n_faces": 6,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 526,
+      "crop_x": 1157,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 527,
+      "crop_x": 2525,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 528,
+      "crop_x": 525,
+      "n_faces": 6,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 529,
+      "crop_x": 525,
+      "n_faces": 6,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 530,
+      "crop_x": 1038,
+      "n_faces": 0,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 531,
+      "crop_x": 1551,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 532,
+      "crop_x": 1551,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 533,
+      "crop_x": 2006,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 534,
+      "crop_x": 1599,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 535,
+      "crop_x": 1599,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 536,
+      "crop_x": 1599,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 537,
+      "crop_x": 1599,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 538,
+      "crop_x": 1599,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 539,
+      "crop_x": 1599,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 540,
+      "crop_x": 1599,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 541,
+      "crop_x": 280,
+      "n_faces": 5,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 542,
+      "crop_x": 280,
+      "n_faces": 6,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 543,
+      "crop_x": 960,
+      "n_faces": 5,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 544,
+      "crop_x": 1640,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 545,
+      "crop_x": 696,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 546,
+      "crop_x": 759,
+      "n_faces": 3,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 547,
+      "crop_x": 759,
+      "n_faces": 5,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 548,
+      "crop_x": 352,
+      "n_faces": 5,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 549,
+      "crop_x": 710,
+      "n_faces": 4,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 550,
+      "crop_x": 1415,
+      "n_faces": 5,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 551,
+      "crop_x": 1415,
+      "n_faces": 6,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 552,
+      "crop_x": 1721,
+      "n_faces": 5,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 553,
+      "crop_x": 1721,
+      "n_faces": 7,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 554,
+      "crop_x": 1721,
+      "n_faces": 7,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 555,
+      "crop_x": 2433,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 556,
+      "crop_x": 2433,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 557,
+      "crop_x": 1469,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 558,
+      "crop_x": 1469,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 559,
+      "crop_x": 1469,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 560,
+      "crop_x": 1469,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 561,
+      "crop_x": 1469,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 562,
+      "crop_x": 1469,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 563,
+      "crop_x": 2471,
+      "n_faces": 3,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 564,
+      "crop_x": 2471,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 565,
+      "crop_x": 1356,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 566,
+      "crop_x": 1795,
+      "n_faces": 2,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 567,
+      "crop_x": 2625,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 568,
+      "crop_x": 1825,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 569,
+      "crop_x": 1825,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 570,
+      "crop_x": 2625,
+      "n_faces": 2,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 571,
+      "crop_x": 2625,
+      "n_faces": 1,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 572,
+      "crop_x": 2625,
+      "n_faces": 1,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 573,
+      "crop_x": 2225,
+      "n_faces": 1,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 574,
+      "crop_x": 2225,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 575,
+      "crop_x": 1870,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 576,
+      "crop_x": 1515,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 577,
+      "crop_x": 1825,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 578,
+      "crop_x": 1825,
+      "n_faces": 1,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 579,
+      "crop_x": 2225,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": true
+    },
+    {
+      "time_sec": 580,
+      "crop_x": 1505,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 581,
+      "crop_x": 1499,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 582,
+      "crop_x": 1514,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 583,
+      "crop_x": 1514,
+      "n_faces": 2,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 584,
+      "crop_x": 1166,
+      "n_faces": 8,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 585,
+      "crop_x": 1166,
+      "n_faces": 8,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 586,
+      "crop_x": 1166,
+      "n_faces": 8,
+      "face_in_crop": true,
+      "best_face_in_crop": true,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 587,
+      "crop_x": 2625,
+      "n_faces": 9,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 588,
+      "crop_x": 1825,
+      "n_faces": 8,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 589,
+      "crop_x": 2225,
+      "n_faces": 8,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 590,
+      "crop_x": 2425,
+      "n_faces": 7,
+      "face_in_crop": true,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 591,
+      "crop_x": 983,
+      "n_faces": 0,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 592,
+      "crop_x": 983,
+      "n_faces": 0,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 593,
+      "crop_x": 983,
+      "n_faces": 0,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 594,
+      "crop_x": 983,
+      "n_faces": 0,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 595,
+      "crop_x": 983,
+      "n_faces": 0,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 596,
+      "crop_x": 983,
+      "n_faces": 0,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 597,
+      "crop_x": 983,
+      "n_faces": 0,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 598,
+      "crop_x": 983,
+      "n_faces": 0,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 599,
+      "crop_x": 983,
+      "n_faces": 0,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 600,
+      "crop_x": 983,
+      "n_faces": 0,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 601,
+      "crop_x": 983,
+      "n_faces": 0,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 602,
+      "crop_x": 983,
+      "n_faces": 0,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 603,
+      "crop_x": 983,
+      "n_faces": 0,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    },
+    {
+      "time_sec": 604,
+      "crop_x": 983,
+      "n_faces": 0,
+      "face_in_crop": false,
+      "best_face_in_crop": false,
+      "edge_violation": false
+    }
+  ],
+  "problems": [
+    {
+      "time_sec": 1,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=301",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 2,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2815, crop center=3232)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 3,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=283",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 4,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2824, crop center=2329)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 5,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=307",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 6,
+      "severity": "MED",
+      "message": "Best face off-center (cx=1360, crop center=1857)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 7,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2137, crop center=1857)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 10,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=2618, faces at [2232])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 11,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2091, crop center=1878)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 13,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=1406, faces at [799, 3021, 3012])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 14,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=792, faces at [790, 3025, 3013])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 15,
+      "severity": "MED",
+      "message": "Best face off-center (cx=798, crop center=1186)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 18,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=802",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 19,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=799",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 20,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=801",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 21,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=798",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 24,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=2023",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 28,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=859",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 29,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=1709, faces at [3084, 712])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 31,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=1822",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 44,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2334, crop center=2079)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 45,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2335, crop center=2079)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 46,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=2625, faces at [1995])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 47,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 47,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2011, crop center=2432)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 48,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=1825, faces at [3046, 826])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 51,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=825",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 54,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=835",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 55,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=832",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 57,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3018",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 58,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3010",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 60,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3027",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 61,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3061",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 62,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3019",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 63,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3019",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 64,
+      "severity": "MED",
+      "message": "Best face off-center (cx=786, crop center=1192)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 65,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3070",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 102,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=790",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 103,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=796",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 104,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3081",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 105,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3075",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 106,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3043",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 121,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=760",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 131,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2346, crop center=2107)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 161,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=1750",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 161,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 163,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 163,
+      "severity": "MED",
+      "message": "Best face off-center (cx=874, crop center=1377)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 165,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 165,
+      "severity": "MED",
+      "message": "Best face off-center (cx=3535, crop center=3232)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 166,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=1827",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 166,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 172,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=2994",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 173,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=1348, faces at [840, 3028])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 176,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=862",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 177,
+      "severity": "MED",
+      "message": "Best face off-center (cx=3012, crop center=2629)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 179,
+      "severity": "MED",
+      "message": "Best face off-center (cx=3043, crop center=2679)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 180,
+      "severity": "MED",
+      "message": "Best face off-center (cx=3049, crop center=2679)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 181,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3000",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 202,
+      "severity": "MED",
+      "message": "Best face off-center (cx=3048, crop center=2610)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 203,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3054",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 204,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 204,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2151, crop center=1571)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 205,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=964, faces at [2265])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 206,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 206,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2118, crop center=1571)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 207,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 207,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2031, crop center=1571)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 208,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=964, faces at [2274])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 209,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=964, faces at [2239])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 210,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=1656, faces at [3028, 765])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 212,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3339",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 213,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=1388, faces at [807, 3054])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 214,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3045",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 215,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3010",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 216,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=2995",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 217,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2266, crop center=2023)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 218,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2244, crop center=2023)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 219,
+      "severity": "MED",
+      "message": "Best face off-center (cx=835, crop center=1235)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 222,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=2116",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 222,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 223,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=2142",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 223,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 224,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=2425, faces at [2139])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 225,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=2225, faces at [2071])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 226,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=2225, faces at [2115])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 227,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=2225, faces at [2077])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 228,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=2225, faces at [2110])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 229,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=2225, faces at [2092])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 230,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=2225, faces at [2130])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 234,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=820",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 235,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=820",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 236,
+      "severity": "MED",
+      "message": "Best face off-center (cx=3042, crop center=2573)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 237,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3309",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 240,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=814",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 241,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=2949",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 250,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=2110",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 252,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=715, faces at [2086, 3205])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 253,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=715, faces at [2082, 3304])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 254,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2049, crop center=2277)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 259,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=907",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 263,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=2136, faces at [2062])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 264,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=2034",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 265,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 265,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2026, crop center=2632)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 267,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=1782",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 269,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2295, crop center=2080)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 270,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2296, crop center=2080)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 274,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2607, crop center=3000)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 275,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 275,
+      "severity": "MED",
+      "message": "Best face off-center (cx=1971, crop center=2533)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 277,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3333",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 278,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3310",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 281,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=2042, faces at [1938])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 282,
+      "severity": "MED",
+      "message": "Best face off-center (cx=3009, crop center=3232)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 283,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 283,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2121, crop center=2655)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 284,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=2127",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 285,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=2059",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 285,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 288,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3307",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 292,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3310",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 292,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 293,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=2083",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 293,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 294,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=2625, faces at [2098])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 295,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3312",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 295,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 297,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 297,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2110, crop center=2649)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 298,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=2073",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 299,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2110, crop center=2432)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 300,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3312",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 301,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=2065",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 301,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 302,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=2106",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 302,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 308,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3313",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 310,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=934",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 311,
+      "severity": "MED",
+      "message": "Best face off-center (cx=3211, crop center=2976)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 312,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=1369, faces at [2964, 937])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 313,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=1569, faces at [2961, 939])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 314,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=2961",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 315,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2983, crop center=2534)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 316,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=2985",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 317,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=2947",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 318,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=2964",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 319,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=2031",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 320,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=1971",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 320,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 323,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3313",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 324,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3309",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 325,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 325,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2028, crop center=2432)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 331,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=916",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 331,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 332,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=1184, faces at [2989, 898])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 336,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=1049, faces at [856, 2877, 3012])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 337,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=1449, faces at [907, 2889])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 339,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=1279",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 340,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=1309",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 341,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=1338",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 342,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3352",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 343,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3363",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 344,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3312",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 346,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=2625, faces at [2014])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 347,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 347,
+      "severity": "MED",
+      "message": "Best face off-center (cx=1975, crop center=2432)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 348,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=834",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 352,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2328, crop center=2101)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 363,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2950, crop center=2597)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 364,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=1990, faces at [1279, 3652, 1846, 3369, 292])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 365,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3652",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 365,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 366,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=1989",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 368,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=867",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 369,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=865",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 387,
+      "severity": "MED",
+      "message": "Best face off-center (cx=3538, crop center=3232)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 390,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3019",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 400,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=1791",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 400,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 406,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=1860",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 407,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 407,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2959, crop center=2397)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 408,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=1190, faces at [816, 2919, 3003])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 413,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3306",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 416,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=825",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 419,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=2010",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 419,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 420,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 420,
+      "severity": "MED",
+      "message": "Best face off-center (cx=1297, crop center=891)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 421,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 421,
+      "severity": "MED",
+      "message": "Best face off-center (cx=1341, crop center=891)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 422,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3651",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 422,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 423,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 423,
+      "severity": "MED",
+      "message": "Best face off-center (cx=1395, crop center=891)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 425,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=1991, faces at [1956, 3312])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 426,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=1938",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 427,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3313",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 430,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=1879, faces at [1795, 3532])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 435,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=913",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 459,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=916",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 463,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=1509, faces at [3025, 915])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 468,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=2988",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 471,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=919",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 474,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=936",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 475,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=940",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 476,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=939",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 479,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=1954, faces at [1911])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 480,
+      "severity": "MED",
+      "message": "Best face off-center (cx=1837, crop center=1314)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 481,
+      "severity": "MED",
+      "message": "Best face off-center (cx=1650, crop center=1314)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 485,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=936",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 486,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=933",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 487,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=930",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 489,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=931",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 498,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=927",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 499,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3000",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 504,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=1584, faces at [2994, 925])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 506,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3358",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 506,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 507,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3654",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 507,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 510,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3351",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 512,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=1728, faces at [3001, 838])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 513,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 513,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2014, crop center=1735)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 514,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 515,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=1128, faces at [784, 2968])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 518,
+      "severity": "MED",
+      "message": "Best face off-center (cx=1275, crop center=1608)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 519,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 519,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2148, crop center=1608)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 520,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=807",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 524,
+      "severity": "MED",
+      "message": "Best face off-center (cx=1266, crop center=918)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 525,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=1843",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 525,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 528,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3654",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 533,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=915",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 541,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3361",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 541,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 542,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 542,
+      "severity": "MED",
+      "message": "Best face off-center (cx=1282, crop center=887)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 543,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3654",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 548,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=2011",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 550,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3342",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 551,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3351",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 554,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2827, crop center=2328)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 564,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=903",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 566,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=1795, faces at [3063, 844])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 567,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=2097",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 568,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2103, crop center=2432)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 569,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2101, crop center=2432)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 570,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=2625, faces at [2076, 2361])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 571,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=2625, faces at [2094])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 572,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=2625, faces at [2079])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 573,
+      "severity": "HIGH",
+      "message": "Face detected but NOT in crop (crop_x=2225, faces at [2073])",
+      "type": "face_missing"
+    },
+    {
+      "time_sec": 574,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=2086",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 574,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 575,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3316",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 576,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3313",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 577,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2109, crop center=2432)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 578,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2107, crop center=2432)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 579,
+      "severity": "LOW",
+      "message": "Face partially cut off at crop edge",
+      "type": "edge_cut"
+    },
+    {
+      "time_sec": 579,
+      "severity": "MED",
+      "message": "Best face off-center (cx=3315, crop center=2832)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 582,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3309",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 583,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=3312",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 585,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2133, crop center=1773)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 586,
+      "severity": "MED",
+      "message": "Best face off-center (cx=2140, crop center=1773)",
+      "type": "off_center"
+    },
+    {
+      "time_sec": 587,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=2299",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 588,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=303",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 589,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=1356",
+      "type": "wrong_face"
+    },
+    {
+      "time_sec": 590,
+      "severity": "MED",
+      "message": "Less salient face in crop; best face at cx=1371",
+      "type": "wrong_face"
+    }
+  ],
+  "total_seconds": 605,
+  "seconds_with_faces": 578,
+  "seconds_face_in_crop": 534,
+  "seconds_best_face_in_crop": 408,
+  "seconds_face_centered": 348
+}

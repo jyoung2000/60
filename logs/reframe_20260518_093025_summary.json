@@ -1,0 +1,1881 @@
+{
+  "session_id": "20260518_093025",
+  "log_path": "D:\\Downloads\\clipai-reframer-fixed (4)\\logs\\reframe_20260518_093025.log",
+  "timers": {},
+  "entries": [
+    {
+      "timestamp": "2026-05-18T09:30:25.841049",
+      "stage": "PERCEIVE",
+      "message": "Face detector: YuNet (primary)"
+    },
+    {
+      "timestamp": "2026-05-18T09:30:29.796631",
+      "stage": "PERCEIVE",
+      "message": "YOLO-World loaded with 10 classes: person, head, face, character, robot, mecha..."
+    },
+    {
+      "timestamp": "2026-05-18T09:30:29.943363",
+      "stage": "PERCEIVE",
+      "message": "YOLO-World v2 loaded as scene-aware subject detector (CPU)"
+    },
+    {
+      "timestamp": "2026-05-18T09:30:30.021384",
+      "stage": "PERCEIVE",
+      "message": "SFace face recognizer loaded"
+    },
+    {
+      "timestamp": "2026-05-18T09:30:30.021621",
+      "stage": "PERCEIVE",
+      "message": "Starting analysis: D:/Downloads/videoplayback.mp4",
+      "sample_fps": 5.0
+    },
+    {
+      "timestamp": "2026-05-18T09:30:30.029717",
+      "stage": "PERCEIVE",
+      "message": "Source: 640x360 @ 24.0fps, 35176 frames, 1467.1s"
+    },
+    {
+      "timestamp": "2026-05-18T09:30:30.029826",
+      "stage": "PERCEIVE",
+      "message": "Face detector: yunet"
+    },
+    {
+      "timestamp": "2026-05-18T09:30:30.029891",
+      "stage": "PERCEIVE",
+      "message": "Detection resolution: 640x360 (scale 1.00x)"
+    },
+    {
+      "timestamp": "2026-05-18T09:30:30.030408",
+      "stage": "PERCEIVE",
+      "message": "Will analyze 7336 samples (5.0 fps, every 200ms)"
+    },
+    {
+      "timestamp": "2026-05-18T09:30:30.986628",
+      "stage": "PERCEIVE",
+      "message": "YOLO-World auto-discovery: found 5 object types in 8 sample frames \u2192 tracking: person(5), helmet(3), airplane(1)"
+    },
+    {
+      "timestamp": "2026-05-18T09:33:52.401077",
+      "stage": "PERCEIVE",
+      "message": "  Face detection 25%: 610 samples with faces (1835/7336 processed)"
+    },
+    {
+      "timestamp": "2026-05-18T09:39:21.047854",
+      "stage": "PERCEIVE",
+      "message": "  Face detection 50%: 1018 samples with faces (3669/7336 processed)"
+    },
+    {
+      "timestamp": "2026-05-18T09:51:45.394949",
+      "stage": "PERCEIVE",
+      "message": "  Face detection 75%: 1883 samples with faces (5503/7336 processed)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.017459",
+      "stage": "PERCEIVE",
+      "message": "Face detection complete:\n  Total samples: 7336\n  Samples with faces: 2822 (38%)\n  Total detections: 4471\n  Unique tracks: 135\n  Scene cuts: 518\n  Detector tier: yunet"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.017832",
+      "stage": "PERCEIVE",
+      "message": "  Track 0: 6 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.017963",
+      "stage": "PERCEIVE",
+      "message": "  Track 1: 34 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.018078",
+      "stage": "PERCEIVE",
+      "message": "  Track 2: 62 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.018174",
+      "stage": "PERCEIVE",
+      "message": "  Track 3: 15 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.018277",
+      "stage": "PERCEIVE",
+      "message": "  Track 4: 1 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.018370",
+      "stage": "PERCEIVE",
+      "message": "  Track 5: 10 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.018463",
+      "stage": "PERCEIVE",
+      "message": "  Track 6: 9 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.018552",
+      "stage": "PERCEIVE",
+      "message": "  Track 7: 4 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.018639",
+      "stage": "PERCEIVE",
+      "message": "  Track 8: 4 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.018727",
+      "stage": "PERCEIVE",
+      "message": "  Track 9: 1 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.018812",
+      "stage": "PERCEIVE",
+      "message": "  Track 10: 2 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.018896",
+      "stage": "PERCEIVE",
+      "message": "  Track 11: 4 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.018979",
+      "stage": "PERCEIVE",
+      "message": "  Track 12: 1 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.019062",
+      "stage": "PERCEIVE",
+      "message": "  Track 13: 2 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.019143",
+      "stage": "PERCEIVE",
+      "message": "  Track 14: 25 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.019225",
+      "stage": "PERCEIVE",
+      "message": "  Track 15: 112 samples (1% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.019306",
+      "stage": "PERCEIVE",
+      "message": "  Track 16: 5 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.019386",
+      "stage": "PERCEIVE",
+      "message": "  Track 17: 36 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.019466",
+      "stage": "PERCEIVE",
+      "message": "  Track 18: 81 samples (1% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.019605",
+      "stage": "PERCEIVE",
+      "message": "  Track 19: 1 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.019686",
+      "stage": "PERCEIVE",
+      "message": "  Track 20: 67 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.019765",
+      "stage": "PERCEIVE",
+      "message": "  Track 21: 17 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.019843",
+      "stage": "PERCEIVE",
+      "message": "  Track 22: 122 samples (1% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.019920",
+      "stage": "PERCEIVE",
+      "message": "  Track 23: 53 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.019999",
+      "stage": "PERCEIVE",
+      "message": "  Track 24: 21 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.020076",
+      "stage": "PERCEIVE",
+      "message": "  Track 25: 46 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.020153",
+      "stage": "PERCEIVE",
+      "message": "  Track 26: 64 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.020237",
+      "stage": "PERCEIVE",
+      "message": "  Track 27: 29 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.020314",
+      "stage": "PERCEIVE",
+      "message": "  Track 28: 27 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.020390",
+      "stage": "PERCEIVE",
+      "message": "  Track 29: 37 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.020466",
+      "stage": "PERCEIVE",
+      "message": "  Track 30: 13 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.020589",
+      "stage": "PERCEIVE",
+      "message": "  Track 31: 28 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.020671",
+      "stage": "PERCEIVE",
+      "message": "  Track 32: 34 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.020748",
+      "stage": "PERCEIVE",
+      "message": "  Track 33: 4 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.020824",
+      "stage": "PERCEIVE",
+      "message": "  Track 34: 34 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.020900",
+      "stage": "PERCEIVE",
+      "message": "  Track 35: 24 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.020979",
+      "stage": "PERCEIVE",
+      "message": "  Track 36: 2 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.021056",
+      "stage": "PERCEIVE",
+      "message": "  Track 37: 26 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.021135",
+      "stage": "PERCEIVE",
+      "message": "  Track 38: 3 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.021215",
+      "stage": "PERCEIVE",
+      "message": "  Track 39: 11 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.021292",
+      "stage": "PERCEIVE",
+      "message": "  Track 40: 3 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.021368",
+      "stage": "PERCEIVE",
+      "message": "  Track 41: 18 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.021444",
+      "stage": "PERCEIVE",
+      "message": "  Track 42: 3 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.021520",
+      "stage": "PERCEIVE",
+      "message": "  Track 43: 4 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.021629",
+      "stage": "PERCEIVE",
+      "message": "  Track 44: 14 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.021706",
+      "stage": "PERCEIVE",
+      "message": "  Track 45: 20 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.021781",
+      "stage": "PERCEIVE",
+      "message": "  Track 46: 5 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.021857",
+      "stage": "PERCEIVE",
+      "message": "  Track 47: 4 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.021932",
+      "stage": "PERCEIVE",
+      "message": "  Track 48: 1 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.022007",
+      "stage": "PERCEIVE",
+      "message": "  Track 49: 48 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.022082",
+      "stage": "PERCEIVE",
+      "message": "  Track 50: 10 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.022158",
+      "stage": "PERCEIVE",
+      "message": "  Track 51: 23 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.022240",
+      "stage": "PERCEIVE",
+      "message": "  Track 52: 2 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.022316",
+      "stage": "PERCEIVE",
+      "message": "  Track 53: 1 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.022390",
+      "stage": "PERCEIVE",
+      "message": "  Track 54: 115 samples (1% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.022464",
+      "stage": "PERCEIVE",
+      "message": "  Track 55: 136 samples (1% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.022539",
+      "stage": "PERCEIVE",
+      "message": "  Track 56: 110 samples (1% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.022613",
+      "stage": "PERCEIVE",
+      "message": "  Track 57: 50 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.022688",
+      "stage": "PERCEIVE",
+      "message": "  Track 58: 45 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.022762",
+      "stage": "PERCEIVE",
+      "message": "  Track 59: 96 samples (1% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.022837",
+      "stage": "PERCEIVE",
+      "message": "  Track 60: 2 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.022911",
+      "stage": "PERCEIVE",
+      "message": "  Track 61: 38 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.022984",
+      "stage": "PERCEIVE",
+      "message": "  Track 62: 4 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.023059",
+      "stage": "PERCEIVE",
+      "message": "  Track 63: 13 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.023134",
+      "stage": "PERCEIVE",
+      "message": "  Track 64: 1 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.023209",
+      "stage": "PERCEIVE",
+      "message": "  Track 65: 1 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.023284",
+      "stage": "PERCEIVE",
+      "message": "  Track 66: 26 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.023358",
+      "stage": "PERCEIVE",
+      "message": "  Track 67: 11 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.023431",
+      "stage": "PERCEIVE",
+      "message": "  Track 68: 290 samples (3% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.023506",
+      "stage": "PERCEIVE",
+      "message": "  Track 69: 6 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.023579",
+      "stage": "PERCEIVE",
+      "message": "  Track 70: 40 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.023654",
+      "stage": "PERCEIVE",
+      "message": "  Track 71: 29 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.023727",
+      "stage": "PERCEIVE",
+      "message": "  Track 72: 91 samples (1% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.023801",
+      "stage": "PERCEIVE",
+      "message": "  Track 73: 61 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.023875",
+      "stage": "PERCEIVE",
+      "message": "  Track 74: 100 samples (1% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.023949",
+      "stage": "PERCEIVE",
+      "message": "  Track 75: 16 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.024024",
+      "stage": "PERCEIVE",
+      "message": "  Track 76: 4 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.024098",
+      "stage": "PERCEIVE",
+      "message": "  Track 77: 17 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.024171",
+      "stage": "PERCEIVE",
+      "message": "  Track 78: 5 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.024255",
+      "stage": "PERCEIVE",
+      "message": "  Track 79: 4 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.024331",
+      "stage": "PERCEIVE",
+      "message": "  Track 80: 46 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.024405",
+      "stage": "PERCEIVE",
+      "message": "  Track 81: 2 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.024479",
+      "stage": "PERCEIVE",
+      "message": "  Track 82: 3 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.024553",
+      "stage": "PERCEIVE",
+      "message": "  Track 83: 58 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.024627",
+      "stage": "PERCEIVE",
+      "message": "  Track 84: 6 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.024731",
+      "stage": "PERCEIVE",
+      "message": "  Track 85: 5 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.024811",
+      "stage": "PERCEIVE",
+      "message": "  Track 86: 15 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.024887",
+      "stage": "PERCEIVE",
+      "message": "  Track 87: 1 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.024961",
+      "stage": "PERCEIVE",
+      "message": "  Track 88: 27 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.025036",
+      "stage": "PERCEIVE",
+      "message": "  Track 89: 1 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.025110",
+      "stage": "PERCEIVE",
+      "message": "  Track 90: 6 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.025184",
+      "stage": "PERCEIVE",
+      "message": "  Track 91: 118 samples (1% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.025258",
+      "stage": "PERCEIVE",
+      "message": "  Track 92: 58 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.025332",
+      "stage": "PERCEIVE",
+      "message": "  Track 93: 1 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.025406",
+      "stage": "PERCEIVE",
+      "message": "  Track 94: 17 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.025481",
+      "stage": "PERCEIVE",
+      "message": "  Track 95: 30 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.025555",
+      "stage": "PERCEIVE",
+      "message": "  Track 96: 22 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.025628",
+      "stage": "PERCEIVE",
+      "message": "  Track 97: 34 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.025702",
+      "stage": "PERCEIVE",
+      "message": "  Track 98: 32 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.025775",
+      "stage": "PERCEIVE",
+      "message": "  Track 99: 136 samples (1% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.025849",
+      "stage": "PERCEIVE",
+      "message": "  Track 100: 49 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.025922",
+      "stage": "PERCEIVE",
+      "message": "  Track 101: 29 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.025995",
+      "stage": "PERCEIVE",
+      "message": "  Track 102: 164 samples (2% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.026068",
+      "stage": "PERCEIVE",
+      "message": "  Track 103: 160 samples (2% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.026142",
+      "stage": "PERCEIVE",
+      "message": "  Track 104: 23 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.026223",
+      "stage": "PERCEIVE",
+      "message": "  Track 105: 4 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.026299",
+      "stage": "PERCEIVE",
+      "message": "  Track 106: 37 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.026374",
+      "stage": "PERCEIVE",
+      "message": "  Track 107: 21 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.026447",
+      "stage": "PERCEIVE",
+      "message": "  Track 108: 15 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.026525",
+      "stage": "PERCEIVE",
+      "message": "  Track 109: 8 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.026599",
+      "stage": "PERCEIVE",
+      "message": "  Track 110: 21 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.026673",
+      "stage": "PERCEIVE",
+      "message": "  Track 111: 12 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.026747",
+      "stage": "PERCEIVE",
+      "message": "  Track 112: 7 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.026820",
+      "stage": "PERCEIVE",
+      "message": "  Track 113: 66 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.026894",
+      "stage": "PERCEIVE",
+      "message": "  Track 114: 12 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.026969",
+      "stage": "PERCEIVE",
+      "message": "  Track 115: 11 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.027042",
+      "stage": "PERCEIVE",
+      "message": "  Track 116: 55 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.027116",
+      "stage": "PERCEIVE",
+      "message": "  Track 117: 19 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.027190",
+      "stage": "PERCEIVE",
+      "message": "  Track 118: 135 samples (1% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.027263",
+      "stage": "PERCEIVE",
+      "message": "  Track 119: 51 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.027337",
+      "stage": "PERCEIVE",
+      "message": "  Track 120: 18 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.027410",
+      "stage": "PERCEIVE",
+      "message": "  Track 121: 23 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.027484",
+      "stage": "PERCEIVE",
+      "message": "  Track 122: 17 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.027557",
+      "stage": "PERCEIVE",
+      "message": "  Track 123: 11 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.027631",
+      "stage": "PERCEIVE",
+      "message": "  Track 124: 1 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.027708",
+      "stage": "PERCEIVE",
+      "message": "  Track 125: 13 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.027782",
+      "stage": "PERCEIVE",
+      "message": "  Track 126: 20 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.027855",
+      "stage": "PERCEIVE",
+      "message": "  Track 127: 37 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.027928",
+      "stage": "PERCEIVE",
+      "message": "  Track 128: 157 samples (2% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.028002",
+      "stage": "PERCEIVE",
+      "message": "  Track 129: 60 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.028077",
+      "stage": "PERCEIVE",
+      "message": "  Track 130: 5 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.028151",
+      "stage": "PERCEIVE",
+      "message": "  Track 131: 2 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.028232",
+      "stage": "PERCEIVE",
+      "message": "  Track 132: 19 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.028306",
+      "stage": "PERCEIVE",
+      "message": "  Track 133: 22 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.028380",
+      "stage": "PERCEIVE",
+      "message": "  Track 134: 5 samples (0% of video)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.043874",
+      "stage": "PERCEIVE",
+      "message": "SFace embeddings: 93 tracks with identity vectors"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.082307",
+      "stage": "PERCEIVE",
+      "message": "Track consolidation: 135 \u2192 15 tracks (120 merges, 3579 face records reassigned)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:18.256970",
+      "stage": "PERCEIVE",
+      "message": "Static-face filter: removed 2 static tracks (28 face records) \u2014 likely figurines/posters"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:19.304949",
+      "stage": "AUDIO",
+      "message": "faster-whisper imported OK"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:19.305080",
+      "stage": "AUDIO",
+      "message": "PyTorch 2.6.0+cu124 (CUDA)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:19.306899",
+      "stage": "AUDIO",
+      "message": "CTranslate2 CUDA: {'int8_bfloat16', 'int8_float16', 'float16', 'bfloat16', 'float32', 'int8_float32', 'int8'}"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:19.306986",
+      "stage": "AUDIO",
+      "message": "CUDA: available=True, reason=ctranslate2 CUDA OK"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:19.307053",
+      "stage": "AUDIO",
+      "message": "Loading small on CUDA fp16..."
+    },
+    {
+      "timestamp": "2026-05-18T10:04:20.077338",
+      "stage": "AUDIO",
+      "message": "Whisper ready: CUDA fp16"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:20.078916",
+      "stage": "AUDIO",
+      "message": "Extracting audio from videoplayback.mp4..."
+    },
+    {
+      "timestamp": "2026-05-18T10:04:22.960329",
+      "stage": "AUDIO",
+      "message": "Audio extracted: 44.8 MB"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:22.960535",
+      "stage": "AUDIO",
+      "message": "Transcribing with small (cuda_float16)... language=auto"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:27.728591",
+      "stage": "AUDIO",
+      "message": "Using batched inference (batch=16, beam=5)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:29.831227",
+      "stage": "AUDIO",
+      "message": "  Transcribing 25% \u2014 5 segments, 2.1s elapsed, ~6s remaining"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:29.858927",
+      "stage": "AUDIO",
+      "message": "  Transcribing 50% \u2014 11 segments, 2.1s elapsed, ~2s remaining"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:31.081521",
+      "stage": "AUDIO",
+      "message": "  Transcribing 76% \u2014 17 segments, 3.4s elapsed, ~1s remaining"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:31.180132",
+      "stage": "AUDIO",
+      "message": "Transcription complete: 22 segments (0 hallucinations quarantined, 135 low-confidence words), language=ja, 11.1s (132.2x realtime)",
+      "speech_seconds": 1296.8,
+      "coverage": "100.0%"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:40.075600",
+      "stage": "PERCEIVE",
+      "message": "Speaker diarization: HF_TOKEN not set. Set HF_TOKEN env var with a Hugging Face token that has accepted pyannote/speaker-diarization-3.1 terms. Falling back to mouth-motion heuristic."
+    },
+    {
+      "timestamp": "2026-05-18T10:04:40.078270",
+      "stage": "PERCEIVE",
+      "message": "Spatial speakers: 2 left tracks, 6 right tracks, 2777 timeline entries (gap=83px)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:40.078704",
+      "stage": "PERCEIVE",
+      "message": "Analysis complete",
+      "elapsed_sec": 2050.04,
+      "face_samples": 7336,
+      "samples_with_faces": 2822,
+      "scene_cuts": 518,
+      "motion_samples": 7335,
+      "source_resolution": "640x360",
+      "detection_resolution": "640x360",
+      "source_fps": 23.976023976023978,
+      "duration_sec": 1467.13
+    },
+    {
+      "timestamp": "2026-05-18T10:04:40.079239",
+      "stage": "CLASSIFY",
+      "message": "Segmenting scenes and routing strategies",
+      "crop_w": 202,
+      "crop_h": 360,
+      "crop_y": 0,
+      "max_x": 438,
+      "target": "1080x1920",
+      "aspect": "9:16"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:40.079533",
+      "stage": "CLASSIFY",
+      "message": "Segmented into 143 scenes"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:40.079591",
+      "stage": "CLASSIFY",
+      "message": "Using Whisper speech data for reframing: 12968 speech timestamps, 22 segments, 8 track-speaker links"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:40.080626",
+      "stage": "CLASSIFY",
+      "message": "Real-track filter: 8/13 tracks have \u226525 samples (\u22655s of screen time)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.039796",
+      "stage": "CLASSIFY",
+      "message": "Word-level speaker lock: 184 locks from 1607 word-speaker pairs"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.040514",
+      "stage": "CLASSIFY",
+      "message": "Speaker lock: 184 locks (word-level, 2839 words, 22 segments)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.069303",
+      "stage": "CLASSIFY",
+      "message": "Global signals: face_density=0.61, motion_energy=0.43, speech_density=0.18, face_persistence=0.08"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.081930",
+      "stage": "CLASSIFY",
+      "message": "TACT coverage: 100.0% (73360 bins) \u2014 covered_silence: 80.6%, covered_speech: 17.9%, low_confidence: 1.5%"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.084242",
+      "stage": "DECIDE",
+      "message": "Scene 1/143: 0.0-6.2s (6.2s) \u2192 adaptive_saliency (4 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.087821",
+      "stage": "DECIDE",
+      "message": "Scene 2/143: 6.2-15.2s (9.0s) \u2192 adaptive_motion (9 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.090050",
+      "stage": "DECIDE",
+      "message": "Scene 3/143: 15.2-18.4s (3.2s) \u2192 adaptive_motion (5 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.095040",
+      "stage": "DECIDE",
+      "message": "Scene 4/143: 18.4-26.2s (7.8s) \u2192 adaptive_face (13 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.105816",
+      "stage": "DECIDE",
+      "message": "Scene 5/143: 26.2-46.6s (20.4s) \u2192 adaptive_face (28 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.111582",
+      "stage": "DECIDE",
+      "message": "Scene 6/143: 46.6-62.2s (15.6s) \u2192 adaptive_face (14 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.116782",
+      "stage": "DECIDE",
+      "message": "Scene 7/143: 62.2-69.4s (7.2s) \u2192 adaptive_face (12 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.128824",
+      "stage": "DECIDE",
+      "message": "Scene 8/143: 69.4-90.6s (21.2s) \u2192 adaptive_face (33 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.130567",
+      "stage": "DECIDE",
+      "message": "Scene 9/143: 90.6-94.2s (3.6s) \u2192 adaptive_motion (3 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.136685",
+      "stage": "DECIDE",
+      "message": "Scene 10/143: 94.2-105.0s (10.8s) \u2192 adaptive_saliency (16 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.143617",
+      "stage": "DECIDE",
+      "message": "Scene 11/143: 105.0-114.6s (9.6s) \u2192 adaptive_person (19 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.155198",
+      "stage": "DECIDE",
+      "message": "Scene 12/143: 114.6-138.8s (24.2s) \u2192 adaptive_person (32 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.157482",
+      "stage": "DECIDE",
+      "message": "Scene 13/143: 138.8-142.2s (3.4s) \u2192 adaptive_motion (5 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.160857",
+      "stage": "DECIDE",
+      "message": "Scene 14/143: 142.2-152.2s (10.0s) \u2192 tact_speaker_high_conf (8 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.168384",
+      "stage": "DECIDE",
+      "message": "Scene 15/143: 152.2-162.4s (10.2s) \u2192 adaptive_saliency (20 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.172618",
+      "stage": "DECIDE",
+      "message": "Scene 16/143: 162.4-172.0s (9.6s) \u2192 adaptive_motion (11 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.177926",
+      "stage": "DECIDE",
+      "message": "Scene 17/143: 172.0-180.4s (8.4s) \u2192 adaptive_center (14 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.182163",
+      "stage": "DECIDE",
+      "message": "Scene 18/143: 180.4-193.0s (12.6s) \u2192 adaptive_face (17 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.187204",
+      "stage": "DECIDE",
+      "message": "Scene 19/143: 193.0-210.0s (17.0s) \u2192 adaptive_speaker (18 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.196009",
+      "stage": "DECIDE",
+      "message": "Scene 20/143: 210.0-231.2s (21.2s) \u2192 adaptive_speaker (20 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.198660",
+      "stage": "DECIDE",
+      "message": "Scene 21/143: 231.2-236.8s (5.6s) \u2192 adaptive_saliency (6 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.201882",
+      "stage": "DECIDE",
+      "message": "Scene 22/143: 236.8-252.6s (15.8s) \u2192 adaptive_face (6 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.205805",
+      "stage": "DECIDE",
+      "message": "Scene 23/143: 252.6-257.4s (4.8s) \u2192 adaptive_saliency (10 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.208228",
+      "stage": "DECIDE",
+      "message": "Scene 24/143: 257.4-265.0s (7.6s) \u2192 adaptive_person (5 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.211781",
+      "stage": "DECIDE",
+      "message": "Scene 25/143: 265.0-271.6s (6.6s) \u2192 adaptive_face (8 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.214704",
+      "stage": "DECIDE",
+      "message": "Scene 26/143: 271.6-274.8s (3.2s) \u2192 adaptive_motion (7 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.216630",
+      "stage": "DECIDE",
+      "message": "Scene 27/143: 274.8-288.8s (14.0s) \u2192 adaptive_face (2 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.221647",
+      "stage": "DECIDE",
+      "message": "Scene 28/143: 288.8-303.2s (14.4s) \u2192 adaptive_face (11 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.223960",
+      "stage": "DECIDE",
+      "message": "Scene 29/143: 303.2-308.0s (4.8s) \u2192 adaptive_motion (5 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.226566",
+      "stage": "DECIDE",
+      "message": "Scene 30/143: 308.0-316.0s (8.0s) \u2192 adaptive_face (5 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.237193",
+      "stage": "DECIDE",
+      "message": "Scene 31/143: 316.0-346.2s (30.2s) \u2192 adaptive_face (26 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.242178",
+      "stage": "DECIDE",
+      "message": "Scene 32/143: 346.2-357.0s (10.8s) \u2192 adaptive_face (12 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.246400",
+      "stage": "DECIDE",
+      "message": "Scene 33/143: 357.0-366.6s (9.6s) \u2192 adaptive_motion (10 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.255647",
+      "stage": "DECIDE",
+      "message": "Scene 34/143: 366.6-390.8s (24.2s) \u2192 adaptive_speaker (23 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.260192",
+      "stage": "DECIDE",
+      "message": "Scene 35/143: 390.8-401.6s (10.8s) \u2192 adaptive_face (11 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.262769",
+      "stage": "DECIDE",
+      "message": "Scene 36/143: 401.6-404.8s (3.2s) \u2192 adaptive_face (5 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.265149",
+      "stage": "DECIDE",
+      "message": "Scene 37/143: 404.8-410.2s (5.4s) \u2192 adaptive_motion (5 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.270063",
+      "stage": "DECIDE",
+      "message": "Scene 38/143: 410.2-416.8s (6.6s) \u2192 adaptive_motion (13 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.272108",
+      "stage": "DECIDE",
+      "message": "Scene 39/143: 416.8-422.6s (5.8s) \u2192 adaptive_motion (4 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.274922",
+      "stage": "DECIDE",
+      "message": "Scene 40/143: 422.6-437.6s (15.0s) \u2192 adaptive_saliency (6 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.279927",
+      "stage": "DECIDE",
+      "message": "Scene 41/143: 437.6-451.6s (14.0s) \u2192 adaptive_person (12 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.283632",
+      "stage": "DECIDE",
+      "message": "Scene 42/143: 451.6-463.4s (11.8s) \u2192 adaptive_face (8 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.284998",
+      "stage": "DECIDE",
+      "message": "Scene 43/143: 463.4-470.2s (6.8s) \u2192 adaptive_person (2 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.287365",
+      "stage": "DECIDE",
+      "message": "Scene 44/143: 470.2-477.8s (7.6s) \u2192 adaptive_face (4 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.292196",
+      "stage": "DECIDE",
+      "message": "Scene 45/143: 477.8-490.8s (13.0s) \u2192 adaptive_saliency (12 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.295257",
+      "stage": "DECIDE",
+      "message": "Scene 46/143: 490.8-498.0s (7.2s) \u2192 adaptive_person (7 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.298422",
+      "stage": "DECIDE",
+      "message": "Scene 47/143: 498.0-503.6s (5.6s) \u2192 adaptive_person (7 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.301831",
+      "stage": "DECIDE",
+      "message": "Scene 48/143: 503.6-509.0s (5.4s) \u2192 adaptive_face (8 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.303873",
+      "stage": "DECIDE",
+      "message": "Scene 49/143: 509.0-512.0s (3.0s) \u2192 adaptive_motion (4 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.306858",
+      "stage": "DECIDE",
+      "message": "Scene 50/143: 512.0-515.4s (3.4s) \u2192 adaptive_person (7 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.308784",
+      "stage": "DECIDE",
+      "message": "Scene 51/143: 515.4-522.8s (7.4s) \u2192 adaptive_face (3 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.319132",
+      "stage": "DECIDE",
+      "message": "Scene 52/143: 522.8-543.4s (20.6s) \u2192 adaptive_face (27 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.323278",
+      "stage": "DECIDE",
+      "message": "Scene 53/143: 543.4-552.8s (9.4s) \u2192 adaptive_motion (10 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.324799",
+      "stage": "DECIDE",
+      "message": "Scene 54/143: 552.8-558.8s (6.0s) \u2192 adaptive_face (2 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.340606",
+      "stage": "DECIDE",
+      "message": "Scene 55/143: 558.8-583.4s (24.6s) \u2192 adaptive_person (43 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.349278",
+      "stage": "DECIDE",
+      "message": "Scene 56/143: 583.4-599.8s (16.4s) \u2192 adaptive_face (22 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.351487",
+      "stage": "DECIDE",
+      "message": "Scene 57/143: 599.8-604.0s (4.2s) \u2192 adaptive_face (4 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.353460",
+      "stage": "DECIDE",
+      "message": "Scene 58/143: 604.0-608.4s (4.4s) \u2192 adaptive_motion (4 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.358305",
+      "stage": "DECIDE",
+      "message": "Scene 59/143: 608.4-617.6s (9.2s) \u2192 adaptive_person (12 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.361424",
+      "stage": "DECIDE",
+      "message": "Scene 60/143: 617.6-624.6s (7.0s) \u2192 adaptive_face (7 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.365575",
+      "stage": "DECIDE",
+      "message": "Scene 61/143: 624.6-630.2s (5.6s) \u2192 adaptive_person (10 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.369199",
+      "stage": "DECIDE",
+      "message": "Scene 62/143: 630.2-643.0s (12.8s) \u2192 adaptive_person (8 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.372504",
+      "stage": "DECIDE",
+      "message": "Scene 63/143: 643.0-655.4s (12.4s) \u2192 adaptive_face (6 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.379882",
+      "stage": "DECIDE",
+      "message": "Scene 64/143: 655.4-661.6s (6.2s) \u2192 adaptive_face (19 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.384343",
+      "stage": "DECIDE",
+      "message": "Scene 65/143: 661.6-675.6s (14.0s) \u2192 adaptive_person (10 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.386432",
+      "stage": "DECIDE",
+      "message": "Scene 66/143: 675.6-683.0s (7.4s) \u2192 tact_speaker_high_conf (3 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.392362",
+      "stage": "DECIDE",
+      "message": "Scene 67/143: 683.0-691.0s (8.0s) \u2192 adaptive_center (15 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.395580",
+      "stage": "DECIDE",
+      "message": "Scene 68/143: 691.0-695.0s (4.0s) \u2192 adaptive_face (6 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.401447",
+      "stage": "DECIDE",
+      "message": "Scene 69/143: 695.0-710.2s (15.2s) \u2192 adaptive_face (14 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.404433",
+      "stage": "DECIDE",
+      "message": "Scene 70/143: 710.2-718.0s (7.8s) \u2192 adaptive_speaker (6 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.405433",
+      "stage": "DECIDE",
+      "message": "Scene 71/143: 718.0-721.0s (3.0s) \u2192 adaptive_person (1 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.418321",
+      "stage": "DECIDE",
+      "message": "Scene 72/143: 721.0-745.4s (24.4s) \u2192 adaptive_speaker (25 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.421330",
+      "stage": "DECIDE",
+      "message": "Scene 73/143: 745.4-755.6s (10.2s) \u2192 adaptive_face (5 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.424015",
+      "stage": "DECIDE",
+      "message": "Scene 74/143: 755.6-770.8s (15.2s) \u2192 adaptive_person (5 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.426404",
+      "stage": "DECIDE",
+      "message": "Scene 75/143: 770.8-778.4s (7.6s) \u2192 adaptive_person (5 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.431423",
+      "stage": "DECIDE",
+      "message": "Scene 76/143: 778.4-785.4s (7.0s) \u2192 adaptive_face (11 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.433436",
+      "stage": "DECIDE",
+      "message": "Scene 77/143: 785.4-788.8s (3.4s) \u2192 adaptive_person (4 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.436882",
+      "stage": "DECIDE",
+      "message": "Scene 78/143: 788.8-793.8s (5.0s) \u2192 adaptive_motion (8 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.438447",
+      "stage": "DECIDE",
+      "message": "Scene 79/143: 793.8-798.0s (4.2s) \u2192 adaptive_face (2 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.441359",
+      "stage": "DECIDE",
+      "message": "Scene 80/143: 798.0-801.2s (3.2s) \u2192 adaptive_face (6 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.451533",
+      "stage": "DECIDE",
+      "message": "Scene 81/143: 801.2-816.2s (15.0s) \u2192 adaptive_face (25 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.453037",
+      "stage": "DECIDE",
+      "message": "Scene 82/143: 816.2-819.6s (3.4s) \u2192 adaptive_face (2 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.456702",
+      "stage": "DECIDE",
+      "message": "Scene 83/143: 819.6-833.8s (14.2s) \u2192 adaptive_face (7 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.458786",
+      "stage": "DECIDE",
+      "message": "Scene 84/143: 833.8-850.8s (17.0s) \u2192 adaptive_face (2 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.462495",
+      "stage": "DECIDE",
+      "message": "Scene 85/143: 850.8-859.2s (8.4s) \u2192 adaptive_face (7 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.475753",
+      "stage": "DECIDE",
+      "message": "Scene 86/143: 859.2-904.8s (45.6s) \u2192 tact_speaker_high_conf (30 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.483000",
+      "stage": "DECIDE",
+      "message": "Scene 87/143: 904.8-927.2s (22.4s) \u2192 adaptive_face (16 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.494610",
+      "stage": "DECIDE",
+      "message": "Scene 88/143: 927.2-946.2s (19.0s) \u2192 adaptive_face (29 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.502028",
+      "stage": "DECIDE",
+      "message": "Scene 89/143: 946.2-956.6s (10.4s) \u2192 adaptive_face (17 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.513306",
+      "stage": "DECIDE",
+      "message": "Scene 90/143: 956.6-974.2s (17.6s) \u2192 adaptive_face (27 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.514909",
+      "stage": "DECIDE",
+      "message": "Scene 91/143: 974.2-977.6s (3.4s) \u2192 adaptive_face (2 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.517260",
+      "stage": "DECIDE",
+      "message": "Scene 92/143: 977.6-982.0s (4.4s) \u2192 adaptive_motion (5 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.524744",
+      "stage": "DECIDE",
+      "message": "Scene 93/143: 982.0-993.4s (11.4s) \u2192 adaptive_motion (19 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.534561",
+      "stage": "DECIDE",
+      "message": "Scene 94/143: 993.4-1004.4s (11.0s) \u2192 adaptive_face (24 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.536417",
+      "stage": "DECIDE",
+      "message": "Scene 95/143: 1004.4-1008.2s (3.8s) \u2192 adaptive_face (3 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.538492",
+      "stage": "DECIDE",
+      "message": "Scene 96/143: 1008.2-1011.6s (3.4s) \u2192 adaptive_face (4 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.543072",
+      "stage": "DECIDE",
+      "message": "Scene 97/143: 1011.6-1017.4s (5.8s) \u2192 adaptive_person (11 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.545778",
+      "stage": "DECIDE",
+      "message": "Scene 98/143: 1017.4-1021.6s (4.2s) \u2192 adaptive_person (5 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.552156",
+      "stage": "DECIDE",
+      "message": "Scene 99/143: 1021.6-1036.4s (14.8s) \u2192 adaptive_face (15 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.553669",
+      "stage": "DECIDE",
+      "message": "Scene 100/143: 1036.4-1041.6s (5.2s) \u2192 adaptive_face (2 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.568211",
+      "stage": "DECIDE",
+      "message": "Scene 101/143: 1041.6-1061.2s (19.6s) \u2192 adaptive_face (36 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.572129",
+      "stage": "DECIDE",
+      "message": "Scene 102/143: 1061.2-1065.0s (3.8s) \u2192 adaptive_person (9 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.580920",
+      "stage": "DECIDE",
+      "message": "Scene 103/143: 1065.0-1079.6s (14.6s) \u2192 adaptive_face (21 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.586154",
+      "stage": "DECIDE",
+      "message": "Scene 104/143: 1079.6-1087.8s (8.2s) \u2192 adaptive_face (12 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.589859",
+      "stage": "DECIDE",
+      "message": "Scene 105/143: 1087.8-1093.0s (5.2s) \u2192 adaptive_person (8 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.591185",
+      "stage": "DECIDE",
+      "message": "Scene 106/143: 1093.0-1096.4s (3.4s) \u2192 adaptive_person (2 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.598617",
+      "stage": "DECIDE",
+      "message": "Scene 107/143: 1096.4-1105.8s (9.4s) \u2192 adaptive_person (18 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.601399",
+      "stage": "DECIDE",
+      "message": "Scene 108/143: 1105.8-1111.2s (5.4s) \u2192 adaptive_motion (6 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.608349",
+      "stage": "DECIDE",
+      "message": "Scene 109/143: 1111.2-1119.4s (8.2s) \u2192 adaptive_face (16 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.628818",
+      "stage": "DECIDE",
+      "message": "Scene 110/143: 1119.4-1178.8s (59.4s) \u2192 adaptive_speaker (46 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.629993",
+      "stage": "DECIDE",
+      "message": "Scene 111/143: 1178.8-1182.0s (3.2s) \u2192 adaptive_motion (1 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.632437",
+      "stage": "DECIDE",
+      "message": "Scene 112/143: 1182.0-1185.2s (3.2s) \u2192 adaptive_person (5 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.635607",
+      "stage": "DECIDE",
+      "message": "Scene 113/143: 1185.2-1189.4s (4.2s) \u2192 adaptive_person (7 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.654100",
+      "stage": "DECIDE",
+      "message": "Scene 114/143: 1189.4-1227.8s (38.4s) \u2192 adaptive_speaker (38 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.661616",
+      "stage": "DECIDE",
+      "message": "Scene 115/143: 1227.8-1234.8s (7.0s) \u2192 adaptive_face (17 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.670490",
+      "stage": "DECIDE",
+      "message": "Scene 116/143: 1234.8-1241.0s (6.2s) \u2192 adaptive_face (21 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.674453",
+      "stage": "DECIDE",
+      "message": "Scene 117/143: 1241.0-1245.2s (4.2s) \u2192 adaptive_person (9 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.678057",
+      "stage": "DECIDE",
+      "message": "Scene 118/143: 1245.2-1250.2s (5.0s) \u2192 adaptive_person (8 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.681435",
+      "stage": "DECIDE",
+      "message": "Scene 119/143: 1250.2-1260.6s (10.4s) \u2192 tact_speaker_high_conf (6 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.685170",
+      "stage": "DECIDE",
+      "message": "Scene 120/143: 1260.6-1265.0s (4.4s) \u2192 adaptive_speaker (7 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.688772",
+      "stage": "DECIDE",
+      "message": "Scene 121/143: 1265.0-1274.4s (9.4s) \u2192 adaptive_face (7 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.697379",
+      "stage": "DECIDE",
+      "message": "Scene 122/143: 1274.4-1286.8s (12.4s) \u2192 adaptive_face (17 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.701877",
+      "stage": "DECIDE",
+      "message": "Scene 123/143: 1286.8-1290.4s (3.6s) \u2192 adaptive_speaker (7 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.704333",
+      "stage": "DECIDE",
+      "message": "Scene 124/143: 1290.4-1293.8s (3.4s) \u2192 adaptive_person (5 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.714514",
+      "stage": "DECIDE",
+      "message": "Scene 125/143: 1293.8-1307.6s (13.8s) \u2192 adaptive_speaker (22 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.718128",
+      "stage": "DECIDE",
+      "message": "Scene 126/143: 1307.6-1314.0s (6.4s) \u2192 adaptive_face (7 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.722148",
+      "stage": "DECIDE",
+      "message": "Scene 127/143: 1314.0-1325.6s (11.6s) \u2192 adaptive_face (8 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.725775",
+      "stage": "DECIDE",
+      "message": "Scene 128/143: 1325.6-1332.6s (7.0s) \u2192 adaptive_face (7 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.731242",
+      "stage": "DECIDE",
+      "message": "Scene 129/143: 1332.6-1352.2s (19.6s) \u2192 adaptive_face (11 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.732215",
+      "stage": "DECIDE",
+      "message": "Scene 130/143: 1352.2-1356.2s (4.0s) \u2192 adaptive_motion (1 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.735488",
+      "stage": "DECIDE",
+      "message": "Scene 131/143: 1356.2-1359.2s (3.0s) \u2192 adaptive_face (7 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.741032",
+      "stage": "DECIDE",
+      "message": "Scene 132/143: 1359.2-1373.8s (14.6s) \u2192 adaptive_face (12 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.742855",
+      "stage": "DECIDE",
+      "message": "Scene 133/143: 1373.8-1379.8s (6.0s) \u2192 adaptive_face (2 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.750267",
+      "stage": "DECIDE",
+      "message": "Scene 134/143: 1379.8-1389.4s (9.6s) \u2192 adaptive_face (16 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.753959",
+      "stage": "DECIDE",
+      "message": "Scene 135/143: 1389.4-1396.8s (7.4s) \u2192 adaptive_face (7 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.759872",
+      "stage": "DECIDE",
+      "message": "Scene 136/143: 1396.8-1405.0s (8.2s) \u2192 adaptive_face (13 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.765050",
+      "stage": "DECIDE",
+      "message": "Scene 137/143: 1405.0-1418.2s (13.2s) \u2192 adaptive_face (10 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.768299",
+      "stage": "DECIDE",
+      "message": "Scene 138/143: 1418.2-1424.2s (6.0s) \u2192 adaptive_motion (7 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.770725",
+      "stage": "DECIDE",
+      "message": "Scene 139/143: 1424.2-1427.2s (3.0s) \u2192 adaptive_person (5 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.777707",
+      "stage": "DECIDE",
+      "message": "Scene 140/143: 1427.2-1442.0s (14.8s) \u2192 adaptive_face (16 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.780658",
+      "stage": "DECIDE",
+      "message": "Scene 141/143: 1442.0-1447.6s (5.6s) \u2192 adaptive_face (5 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.783915",
+      "stage": "DECIDE",
+      "message": "Scene 142/143: 1447.6-1452.2s (4.6s) \u2192 tact_speaker_high_conf (7 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.786550",
+      "stage": "DECIDE",
+      "message": "Scene 143/143: 1452.2-1467.1s (14.9s) \u2192 adaptive_saliency (5 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:41.823805",
+      "stage": "DECIDE",
+      "message": "Speaker lock applied: 213 keyframes overridden, 169 segment-start anchors inserted"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:42.038765",
+      "stage": "DECIDE",
+      "message": "Safety pass: corrected 169 keyframes, inserted 199 new corrections (total: 1972 keyframes)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:42.039454",
+      "stage": "DECIDE",
+      "message": "RenderPlan complete: 1604 keyframes, 143 scenes in 1.96s",
+      "strategies": [
+        "adaptive_saliency",
+        "adaptive_motion",
+        "adaptive_motion",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_motion",
+        "adaptive_saliency",
+        "adaptive_person",
+        "adaptive_person",
+        "adaptive_motion",
+        "tact_speaker_high_conf",
+        "adaptive_saliency",
+        "adaptive_motion",
+        "adaptive_center",
+        "adaptive_face",
+        "adaptive_speaker",
+        "adaptive_speaker",
+        "adaptive_saliency",
+        "adaptive_face",
+        "adaptive_saliency",
+        "adaptive_person",
+        "adaptive_face",
+        "adaptive_motion",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_motion",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_motion",
+        "adaptive_speaker",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_motion",
+        "adaptive_motion",
+        "adaptive_motion",
+        "adaptive_saliency",
+        "adaptive_person",
+        "adaptive_face",
+        "adaptive_person",
+        "adaptive_face",
+        "adaptive_saliency",
+        "adaptive_person",
+        "adaptive_person",
+        "adaptive_face",
+        "adaptive_motion",
+        "adaptive_person",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_motion",
+        "adaptive_face",
+        "adaptive_person",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_motion",
+        "adaptive_person",
+        "adaptive_face",
+        "adaptive_person",
+        "adaptive_person",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_person",
+        "tact_speaker_high_conf",
+        "adaptive_center",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_speaker",
+        "adaptive_person",
+        "adaptive_speaker",
+        "adaptive_face",
+        "adaptive_person",
+        "adaptive_person",
+        "adaptive_face",
+        "adaptive_person",
+        "adaptive_motion",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_face",
+        "tact_speaker_high_conf",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_motion",
+        "adaptive_motion",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_person",
+        "adaptive_person",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_person",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_person",
+        "adaptive_person",
+        "adaptive_person",
+        "adaptive_motion",
+        "adaptive_face",
+        "adaptive_speaker",
+        "adaptive_motion",
+        "adaptive_person",
+        "adaptive_person",
+        "adaptive_speaker",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_person",
+        "adaptive_person",
+        "tact_speaker_high_conf",
+        "adaptive_speaker",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_speaker",
+        "adaptive_person",
+        "adaptive_speaker",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_motion",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_face",
+        "adaptive_motion",
+        "adaptive_person",
+        "adaptive_face",
+        "adaptive_face",
+        "tact_speaker_high_conf",
+        "adaptive_saliency"
+      ]
+    },
+    {
+      "timestamp": "2026-05-18T10:04:42.105586",
+      "stage": "SMOOTH",
+      "message": "[GRADIENT] Recentered 0.0-6.2s (adaptive_saliency): x=128\u2192216 (gradient centroid=317)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:42.106206",
+      "stage": "SMOOTH",
+      "message": "[GRADIENT] Fixed 1 stuck scene(s) via Sobel gradient centering"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:42.230465",
+      "stage": "SMOOTH",
+      "message": "Predictive anchoring: 1972 \u2192 478 keyframes (481 anchors, 0 inclusion fixes, 3 blips removed, 0 centered)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:42.232357",
+      "stage": "SMOOTH",
+      "message": "Smoothed 478 \u2192 388 keyframes (clamped 1 vel, removed 0 dupes, dejittered 55, merged 2, consolidated 24 pans, hold-enforced 9)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:45.032318",
+      "stage": "TRANSLATE",
+      "message": "Whisper native translate: ja \u2192 en (direct audio\u2192English, single-step)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:53.190340",
+      "stage": "TRANSLATE",
+      "message": "Whisper translate complete: 22 segments (direct ja \u2192 en)"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:53.195997",
+      "stage": "TRANSLATE",
+      "message": "Loaded 7 glossary entries"
+    },
+    {
+      "timestamp": "2026-05-18T10:04:53.196552",
+      "stage": "TRANSLATE",
+      "message": "Whisper native translate: 22 segments (ja\u2192en, direct audio-to-English)"
+    },
+    {
+      "timestamp": "2026-05-18T14:04:55.653278",
+      "stage": "EVALUATE",
+      "message": "Starting reframe quality assessment"
+    },
+    {
+      "timestamp": "2026-05-18T14:04:55.988458",
+      "stage": "EVALUATE",
+      "message": "Assessment complete",
+      "overall_grade": "A",
+      "overall_score": 91.2022194533637,
+      "face_coverage_pct": 97.86856127886323,
+      "saliency_accuracy_pct": 86.85612788632326,
+      "problem_count": 182
+    },
+    {
+      "timestamp": "2026-05-18T14:04:55.997585",
+      "stage": "RENDER",
+      "message": "GPU detection",
+      "nvenc": true,
+      "nvdec": true,
+      "scale_cuda": true
+    },
+    {
+      "timestamp": "2026-05-18T14:04:55.997795",
+      "stage": "RENDER",
+      "message": "Export: 1080x1920, 35175 frames"
+    },
+    {
+      "timestamp": "2026-05-18T14:04:55.997931",
+      "stage": "RENDER",
+      "message": "Reducing 388 keyframes for FFmpeg expression safety"
+    },
+    {
+      "timestamp": "2026-05-18T14:04:55.998262",
+      "stage": "RENDER",
+      "message": "Reduced to 332 export keyframes"
+    },
+    {
+      "timestamp": "2026-05-18T14:04:55.998490",
+      "stage": "RENDER",
+      "message": "Crop expression: 7344 chars, 332 keyframes, TOO LONG/DEEP \u2014 will use pipe"
+    },
+    {
+      "timestamp": "2026-05-18T14:04:55.998588",
+      "stage": "RENDER",
+      "message": "[Method C] Using Python pipe export (slowest, always works)"
+    },
+    {
+      "timestamp": "2026-05-18T14:07:05.696297",
+      "stage": "RENDER",
+      "message": "Export complete",
+      "elapsed_sec": 130.64,
+      "output_path": "D:/Downloads/xczcas.mp4",
+      "output_size_mb": 1077.44
+    }
+  ]
+}

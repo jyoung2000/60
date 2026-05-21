@@ -1,0 +1,225 @@
+2026-05-17 19:21:16 [INFO ] Session started: 20260517_192116
+2026-05-17 19:21:16 [INFO ] Log file: D:\Downloads\v565-upgraded (54)\logs\reframe_20260517_192116.log
+2026-05-17 19:21:16 [INFO ] [PERCEIVE] Face detector: YuNet (primary)
+2026-05-17 19:21:20 [INFO ] [PERCEIVE] YOLO-World loaded with 10 classes: person, head, face, character, robot, mecha...
+2026-05-17 19:21:21 [INFO ] [PERCEIVE] YOLO-World v2 loaded as scene-aware subject detector (CPU)
+2026-05-17 19:21:21 [INFO ] [PERCEIVE] SFace face recognizer loaded
+2026-05-17 19:21:21 [DEBUG] Timer started: perceive
+2026-05-17 19:21:21 [INFO ] [PERCEIVE] Starting analysis: D:/Downloads/Tank vs Tyrese Verzuz Battle Officially Set.mp4
+2026-05-17 19:21:21 [DEBUG]   sample_fps: 5.0
+2026-05-17 19:21:21 [INFO ] [PERCEIVE] Source: 3840x2160 @ 24.0fps, 14540 frames, 605.8s
+2026-05-17 19:21:21 [INFO ] [PERCEIVE] Face detector: yunet
+2026-05-17 19:21:21 [INFO ] [PERCEIVE] Detection resolution: 1280x720 (scale 0.33x)
+2026-05-17 19:21:21 [INFO ] [PERCEIVE] Will analyze 3030 samples (5.0 fps, every 200ms)
+2026-05-17 19:21:23 [INFO ] [PERCEIVE] YOLO-World auto-discovery: found 7 object types in 8 sample frames → tracking: person(15), microphone(10), toy(4), book(3), camera(3), cup(3)
+2026-05-17 19:24:57 [INFO ] [PERCEIVE]   Face detection 24%: 741 samples with faces (758/3030 processed)
+2026-05-17 19:28:34 [INFO ] [PERCEIVE]   Face detection 49%: 1488 samples with faces (1515/3030 processed)
+2026-05-17 19:31:49 [INFO ] [PERCEIVE]   Face detection 74%: 2225 samples with faces (2272/3030 processed)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Face detection 99%: 2879 samples with faces (3029/3030 processed)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE] Face detection complete:
+  Total samples: 3030
+  Samples with faces: 2879 (95%)
+  Total detections: 5464
+  Unique tracks: 94
+  Scene cuts: 83
+  Detector tier: yunet
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 0: 34 samples (1% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 1: 34 samples (1% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 2: 34 samples (1% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 3: 147 samples (4% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 4: 34 samples (1% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 5: 117 samples (3% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 6: 19 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 7: 8 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 8: 191 samples (6% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 9: 81 samples (2% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 10: 191 samples (6% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 11: 66 samples (2% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 12: 2 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 13: 9 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 14: 31 samples (1% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 15: 52 samples (1% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 16: 80 samples (2% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 17: 7 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 18: 92 samples (3% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 19: 162 samples (5% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 20: 191 samples (6% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 21: 3 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 22: 2 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 23: 3 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 24: 66 samples (2% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 25: 129 samples (4% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 26: 152 samples (5% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 27: 26 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 28: 158 samples (5% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 29: 27 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 30: 44 samples (1% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 31: 21 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 32: 93 samples (3% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 33: 164 samples (5% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 34: 1 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 35: 49 samples (1% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 36: 55 samples (1% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 37: 32 samples (1% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 38: 120 samples (3% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 39: 60 samples (1% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 40: 48 samples (1% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 41: 28 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 42: 18 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 43: 25 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 44: 120 samples (3% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 45: 15 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 46: 18 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 47: 66 samples (2% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 48: 23 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 49: 9 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 50: 60 samples (1% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 51: 192 samples (6% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 52: 3 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 53: 78 samples (2% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 54: 53 samples (1% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 55: 20 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 56: 51 samples (1% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 57: 18 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 58: 249 samples (8% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 59: 5 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 60: 96 samples (3% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 61: 1 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 62: 25 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 63: 10 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 64: 179 samples (5% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 65: 9 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 66: 19 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 67: 70 samples (2% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 68: 37 samples (1% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 69: 73 samples (2% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 70: 32 samples (1% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 71: 81 samples (2% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 72: 28 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 73: 291 samples (9% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 74: 26 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 75: 60 samples (1% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 76: 55 samples (1% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 77: 63 samples (2% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 78: 23 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 79: 56 samples (1% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 80: 4 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 81: 16 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 82: 7 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 83: 7 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 84: 13 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 85: 6 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 86: 67 samples (2% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 87: 39 samples (1% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 88: 32 samples (1% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 89: 32 samples (1% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 90: 32 samples (1% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 91: 28 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 92: 32 samples (1% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE]   Track 93: 29 samples (0% of video)
+2026-05-17 19:35:07 [INFO ] [PERCEIVE] SFace embeddings: 85 tracks with identity vectors
+2026-05-17 19:35:07 [INFO ] [PERCEIVE] Track consolidation: 94 → 13 tracks (81 merges, 4426 face records reassigned)
+2026-05-17 19:35:08 [INFO ] [AUDIO] faster-whisper imported OK
+2026-05-17 19:35:08 [INFO ] [AUDIO] PyTorch 2.6.0+cu124 (CUDA)
+2026-05-17 19:35:08 [INFO ] [AUDIO] CTranslate2 CUDA: {'float16', 'int8_bfloat16', 'int8_float32', 'float32', 'int8', 'bfloat16', 'int8_float16'}
+2026-05-17 19:35:08 [INFO ] [AUDIO] CUDA: available=True, reason=ctranslate2 CUDA OK
+2026-05-17 19:35:08 [INFO ] [AUDIO] Loading small on CUDA fp16...
+2026-05-17 19:35:09 [INFO ] [AUDIO] Whisper ready: CUDA fp16
+2026-05-17 19:35:09 [DEBUG] Timer started: transcribe
+2026-05-17 19:35:09 [INFO ] [AUDIO] Extracting audio from Tank vs Tyrese Verzuz Battle Officially Set.mp4...
+2026-05-17 19:35:09 [INFO ] [AUDIO] Audio extracted: 18.5 MB
+2026-05-17 19:35:09 [INFO ] [AUDIO] Transcribing with small (cuda_float16)... language=auto
+2026-05-17 19:35:10 [INFO ] [AUDIO] Using batched inference (batch=16, beam=5)
+2026-05-17 19:35:12 [INFO ] [AUDIO]   Transcribing 25% — 7 segments, 1.4s elapsed, ~4s remaining
+2026-05-17 19:35:12 [INFO ] [AUDIO]   Transcribing 52% — 14 segments, 1.4s elapsed, ~1s remaining
+2026-05-17 19:35:13 [INFO ] [AUDIO]   Transcribing 78% — 20 segments, 2.3s elapsed, ~1s remaining
+2026-05-17 19:35:13 [INFO ] Timer [transcribe]: 4.05s
+2026-05-17 19:35:13 [INFO ] [AUDIO] Transcription complete: 25 segments (0 hallucinations quarantined, 136 low-confidence words), language=en, 4.0s (149.6x realtime)
+2026-05-17 19:35:13 [DEBUG]   speech_seconds: 576.6
+2026-05-17 19:35:13 [DEBUG]   coverage: 100.0%
+2026-05-17 19:35:15 [INFO ] [PERCEIVE] Speaker diarization: HF_TOKEN not set. Set HF_TOKEN env var with a Hugging Face token that has accepted pyannote/speaker-diarization-3.1 terms. Falling back to mouth-motion heuristic.
+2026-05-17 19:35:15 [INFO ] [PERCEIVE] Spatial speakers: 2 left tracks, 8 right tracks, 2875 timeline entries (gap=876px)
+2026-05-17 19:35:15 [INFO ] Timer [perceive]: 833.96s
+2026-05-17 19:35:15 [INFO ] [PERCEIVE] Analysis complete
+2026-05-17 19:35:15 [DEBUG]   elapsed_sec: 833.96
+2026-05-17 19:35:15 [DEBUG]   face_samples: 3030
+2026-05-17 19:35:15 [DEBUG]   samples_with_faces: 2879
+2026-05-17 19:35:15 [DEBUG]   scene_cuts: 83
+2026-05-17 19:35:15 [DEBUG]   motion_samples: 3029
+2026-05-17 19:35:15 [DEBUG]   source_resolution: 3840x2160
+2026-05-17 19:35:15 [DEBUG]   detection_resolution: 1280x720
+2026-05-17 19:35:15 [DEBUG]   source_fps: 24.000052819923674
+2026-05-17 19:35:15 [DEBUG]   duration_sec: 605.83
+2026-05-17 19:35:15 [DEBUG] Timer started: plan
+2026-05-17 19:35:15 [INFO ] [CLASSIFY] Segmenting scenes and routing strategies
+2026-05-17 19:35:15 [DEBUG]   crop_w: 1215
+2026-05-17 19:35:15 [DEBUG]   crop_h: 2160
+2026-05-17 19:35:15 [DEBUG]   crop_y: 0
+2026-05-17 19:35:15 [DEBUG]   max_x: 2625
+2026-05-17 19:35:15 [DEBUG]   target: 1080x1920
+2026-05-17 19:35:15 [DEBUG]   aspect: 9:16
+2026-05-17 19:35:15 [INFO ] [CLASSIFY] Segmented into 42 scenes
+2026-05-17 19:35:15 [INFO ] [CLASSIFY] Using Whisper speech data for reframing: 5766 speech timestamps, 25 segments, 10 track-speaker links
+2026-05-17 19:35:15 [INFO ] [CLASSIFY] Real-track filter: 10/13 tracks have ≥25 samples (≥5s of screen time)
+2026-05-17 19:35:15 [INFO ] [CLASSIFY] Word-level speaker lock: 264 locks from 2005 word-speaker pairs
+2026-05-17 19:35:15 [INFO ] [CLASSIFY] Speaker lock: 264 locks (word-level, 2010 words, 25 segments)
+2026-05-17 19:35:15 [INFO ] [CLASSIFY] Global signals: face_density=1.80, motion_energy=0.30, speech_density=0.46, face_persistence=0.18
+2026-05-17 19:35:15 [INFO ] [CLASSIFY] TACT coverage: 100.0% (30293 bins) — covered_speech: 46.0%, covered_silence: 50.0%, low_confidence: 3.9%
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 1/42: 0.0-11.4s (11.4s) → adaptive_speaker (15 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 2/42: 11.4-17.2s (5.8s) → tact_speaker_high_conf (6 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 3/42: 17.2-25.0s (7.8s) → adaptive_speaker (14 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 4/42: 25.0-31.8s (6.8s) → tact_speaker_high_conf (7 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 5/42: 31.8-36.8s (5.0s) → adaptive_face (1 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 6/42: 36.8-47.4s (10.6s) → tact_speaker_high_conf (7 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 7/42: 47.4-158.8s (111.4s) → tact_speaker_high_conf (45 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 8/42: 158.8-166.6s (7.8s) → tact_speaker_high_conf (13 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 9/42: 166.6-200.8s (34.2s) → tact_speaker_high_conf (15 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 10/42: 200.8-211.6s (10.8s) → adaptive_face (13 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 11/42: 211.6-219.6s (8.0s) → adaptive_face (11 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 12/42: 219.6-233.0s (13.4s) → adaptive_speaker (5 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 13/42: 233.0-237.8s (4.8s) → adaptive_speaker (8 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 14/42: 237.8-247.2s (9.4s) → adaptive_speaker (7 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 15/42: 247.2-254.6s (7.4s) → tact_speaker_high_conf (3 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 16/42: 254.6-274.4s (19.8s) → adaptive_face (15 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 17/42: 274.4-282.6s (8.2s) → adaptive_face (5 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 18/42: 282.6-286.6s (4.0s) → adaptive_face (9 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 19/42: 286.6-303.0s (16.4s) → adaptive_face (21 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 20/42: 303.0-309.8s (6.8s) → adaptive_face (4 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 21/42: 309.8-318.6s (8.8s) → adaptive_face (8 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 22/42: 318.6-322.2s (3.6s) → adaptive_face (9 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 23/42: 322.2-325.4s (3.2s) → adaptive_face (4 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 24/42: 325.4-344.0s (18.6s) → adaptive_speaker (16 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 25/42: 344.0-347.4s (3.4s) → tact_speaker_high_conf (7 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 26/42: 347.4-367.6s (20.2s) → adaptive_speaker (16 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 27/42: 367.6-377.8s (10.2s) → adaptive_face (3 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 28/42: 377.8-382.8s (5.0s) → adaptive_speaker (5 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 29/42: 382.8-392.0s (9.2s) → tact_speaker_high_conf (17 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 30/42: 392.0-406.4s (14.4s) → tact_speaker_high_conf (8 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 31/42: 406.4-413.6s (7.2s) → adaptive_speaker (6 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 32/42: 413.6-424.6s (11.0s) → adaptive_speaker (11 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 33/42: 424.6-432.8s (8.2s) → tact_speaker_high_conf (24 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 34/42: 432.8-479.6s (46.8s) → adaptive_speaker (21 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 35/42: 479.6-484.0s (4.4s) → adaptive_face (5 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 36/42: 484.0-492.2s (8.2s) → adaptive_speaker (3 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 37/42: 492.2-495.6s (3.4s) → adaptive_speaker (11 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 38/42: 495.6-519.4s (23.8s) → adaptive_speaker (39 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 39/42: 519.4-526.8s (7.4s) → adaptive_speaker (10 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 40/42: 526.8-566.8s (40.0s) → adaptive_speaker (42 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 41/42: 566.8-590.4s (23.6s) → tact_speaker_high_conf (35 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Scene 42/42: 590.4-605.8s (15.4s) → adaptive_saliency (1 keyframes)
+2026-05-17 19:35:15 [INFO ] [DECIDE] Speaker lock applied: 427 keyframes overridden, 221 segment-start anchors inserted
+2026-05-17 19:35:15 [INFO ] [DECIDE] Safety pass: corrected 235 keyframes, inserted 428 new corrections (total: 1174 keyframes)
+2026-05-17 19:35:15 [INFO ] Timer [plan]: 0.32s
+2026-05-17 19:35:15 [INFO ] [DECIDE] RenderPlan complete: 525 keyframes, 42 scenes in 0.32s
+2026-05-17 19:35:15 [DEBUG]   strategies: ['adaptive_speaker', 'tact_speaker_high_conf', 'adaptive_speaker', 'tact_speaker_high_conf', 'adaptive_face', 'tact_speaker_high_conf', 'tact_speaker_high_conf', 'tact_speaker_high_conf', 'tact_speaker_high_conf', 'adaptive_face', 'adaptive_face', 'adaptive_speaker', 'adaptive_speaker', 'adaptive_speaker', 'tact_speaker_high_conf', 'adaptive_face', 'adaptive_face', 'adaptive_face', 'adaptive_face', 'adaptive_face', 'adaptive_face', 'adaptive_face', 'adaptive_face', 'adaptive_speaker', 'tact_speaker_high_conf', 'adaptive_speaker', 'adaptive_face', 'adaptive_speaker', 'tact_speaker_high_conf', 'tact_speaker_high_conf', 'adaptive_speaker', 'adaptive_speaker', 'tact_speaker_high_conf', 'adaptive_speaker', 'adaptive_face', 'adaptive_speaker', 'adaptive_speaker', 'adaptive_speaker', 'adaptive_speaker', 'adaptive_speaker', 'tact_speaker_high_conf', 'adaptive_saliency']
+2026-05-17 19:35:15 [INFO ] [SMOOTH] Predictive anchoring: 1174 → 464 keyframes (464 anchors, 0 inclusion fixes, 0 blips removed, 0 centered)
+2026-05-17 19:35:15 [INFO ] [SMOOTH] Smoothed 464 → 345 keyframes (clamped 196 vel, removed 0 dupes, dejittered 87, merged 2, consolidated 20 pans, hold-enforced 10)
+2026-05-17 21:10:17 [DEBUG] Timer started: evaluate
+2026-05-17 21:10:17 [INFO ] [EVALUATE] Starting reframe quality assessment
+2026-05-17 21:10:17 [INFO ] Timer [evaluate]: 0.07s
+2026-05-17 21:10:17 [INFO ] [EVALUATE] Assessment complete
+2026-05-17 21:10:17 [DEBUG]   overall_grade: B
+2026-05-17 21:10:17 [DEBUG]   overall_score: 80.41457173799492
+2026-05-17 21:10:17 [DEBUG]   face_coverage_pct: 92.38754325259517
+2026-05-17 21:10:17 [DEBUG]   saliency_accuracy_pct: 70.58823529411765
+2026-05-17 21:10:17 [DEBUG]   problem_count: 272
